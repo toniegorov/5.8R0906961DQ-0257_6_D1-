@@ -1,0 +1,41 @@
+[expected_images_versions]
+41 fpga-emg-version = 1642
+41 ifs-emg-version = 30
+41 ifs-root-version = 1076
+41 efs-system-version = 1076
+41 fpga-version = 2020
+
+[expected_MOST_versions]
+DVD\Main\14\default\application = 1319680
+IT\NAD\1\default\application = 2300
+IT\NAD\2\default\application = 2300
+IT\NAD\3\default\application = 2300
+IT\NAD\4\default\application = 2300
+MuGPS\Main\31\default\application = 500
+MuINIC\Main\41\default\application = 17827601
+MuIOC\Main\41\default\Application = 1590
+MuIOC\Main\41\default\Bootloader = 789
+MuGPS\Main\41\default\application = 500
+
+[expected_FileCopy_versions]
+-------- 0 /HBpersistence/sss/general = 61
+-------- 0 /mnt/sss/recog/de_DE = 48
+-------- 0 /mnt/sss/recog/it_IT = 48
+-------- 0 /mnt/sss/recog/en_GB = 47
+-------- 0 /mnt/sss/recog/es_ES = 47
+-------- 0 /mnt/sss/recog/fr_FR = 47
+-------- 0 /mnt/sss/recog/nl_NL = 47
+-------- 0 /mnt/sss/recog/pt_PT = 47
+-------- 0 /mnt/sss/recog/en_SA = 47
+-------- 0 /mnt/sss/tts/de_DE = 35
+-------- 0 /mnt/sss/tts/ru_RU = 34
+-------- 0 /mnt/sss/tts/it_IT = 33
+-------- 0 /mnt/sss/tts/en_SA = 33
+-------- 0 /mnt/sss/tts/en_GB = 32
+-------- 0 /mnt/sss/tts/es_ES = 32
+-------- 0 /mnt/sss/tts/nl_NL = 32
+-------- 0 /mnt/sss/tts/fr_FR = 31
+-------- 0 /mnt/sss/tts/pt_PT = 31
+
+[CRC]
+75b5342b

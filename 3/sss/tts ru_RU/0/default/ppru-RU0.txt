@@ -1,0 +1,39 @@
+﻿# SVOX preproc system-configuration file
+# 
+# Project(s): - AUDI
+# Version:1.0
+# Date: Nov. 07, 2006
+# 
+# History:
+# 
+# v1,     2006-11-07  Initial release
+# v1.1    2007-10-25  updated by YB(HB)        
+#                     
+NETWORK CONTEXTEXTENSIONS
+
+
+PRODUCTIONS
+
+  
+CONTEXTS
+
+CONTEXT DEFAULT =
+.
+
+CONTEXT TMC =                                       # Target context. To be activated at customer side. 
+  ENABLE SYSTEM DEFAULT
+  ENABLE SYSTEM ACRONYMCAPS
+  ENABLE SYSTEM ALL_RULES2
+.
+                                                  
+
+CONTEXT NAVI =                                       # Target context. To be activated at customer side. 
+  ENABLE SYSTEM DEFAULT
+  ENABLE SYSTEM ACRONYMCAPS
+  ENABLE SYSTEM ALL_RULES2
+.
+
+
+
+  
+  

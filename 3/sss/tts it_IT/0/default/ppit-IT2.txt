@@ -1,0 +1,58 @@
+# Project(s):	HBAS internal -- all projects
+# Version:		1.0
+# Date:			08/05/2007
+# Language:		de_DE
+# Comment:		project independent exception handling
+#
+# History:
+#
+# v1,     2007-05-08	Initial release
+# v2,     2007-05-16  Adapted to Audi MMI3G de_DE
+# v2.1    2007-09-14  used for other languages and added last exception for hyphens 
+#
+
+NETWORK CONTEXTEXTENSIONS_2
+
+PRODUCTIONS
+
+EXCEPTION_ALL_LANG =
+    L<x> '/' L<y>				Out<x, ' ', y>			# Ignore Slashes
+|   L<x> ' /' L<y>				Out<x, ' ', y>			# Ignore Slashes
+|   L<x> '/ ' L<y>				Out<x, ' ', y>			# Ignore Slashes
+|   L<x> ' / ' L<y>				Out<x, ' ', y>			# Ignore Slashes
+|   L<x> '-' L<y> '-' L<z> '-' L<a>			Out<x, ' ', y, ' ', z, ' ', a>	# Ignore triple Hyphens
+|   L<x> ' -' L<y> ' -' L<z> ' -' L<a>		Out<x, ' ', y, ' ', z, ' ', a>	# Ignore triple Hyphens
+|   L<x> '- ' L<y> '- ' L<z> '- ' L<a>		Out<x, ' ', y, ' ', z, ' ', a>	# Ignore triple Hyphens
+|   L<x> ' - ' L<y> ' - ' L<z> ' - ' L<a>	Out<x, ' ', y, ' ', z, ' ', a>	# Ignore triple Hyphens
+|   L<x> '-' L<y> '-' L<z>		Out<x, ' ', y, ' ', z>	# Ignore double Hyphens
+|   L<x> ' -' L<y> ' -' L<z>	Out<x, ' ', y, ' ', z>	# Ignore double Hyphens
+|   L<x> '- ' L<y> '- ' L<z>	Out<x, ' ', y, ' ', z>	# Ignore double Hyphens
+|   L<x> ' - ' L<y> ' - ' L<z>	Out<x, ' ', y, ' ', z>	# Ignore double Hyphens
+|   L<x> '-' L<y>				Out<x, ' ', y>			# Ignore Hyphens
+|   L<x> ' -' L<y>				Out<x, ' ', y>			# Ignore Hyphens
+|   L<x> '- ' L<y>				Out<x, ' ', y>			# Ignore Hyphens
+|   L<x> ' - ' L<y>				Out<x, ' ', y>			# Ignore Hyphens
+|   '- '		Out<' '> # prevent speaking of hyphen at all
+.
+
+#|   L<'US'> '-' D<n>        	Out<'U', 'S', n>       # Spell US
+
+EXCEPTION_RULES =
+  (
+    EXCEPTION_ALL_LANG<x, cost<1000>>           Out<x>
+  )
+.
+
+CONTEXTS
+
+CONTEXT DEFAULT =
+  ENABLE CONTEXTEXTENSIONS_2 EXCEPTION_RULES
+.
+
+CONTEXT NAVI =                                       # Target context. To be activated at customer side.
+  ENABLE CONTEXTEXTENSIONS_2 EXCEPTION_RULES
+.
+
+CONTEXT TMC =                                       # Target context. To be activated at customer side.
+  ENABLE CONTEXTEXTENSIONS_2 EXCEPTION_RULES
+.

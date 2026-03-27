@@ -1,0 +1,366 @@
+#############################################################################   
+#  
+# This is the description file for the Software Update of Audi components
+#
+#############################################################################
+
+[common]
+release = "HNav_EU_K0257_6_D1"
+vendor = "HBAS"
+variant = "9307"
+variant2 = "9308"
+region = "Europe"
+region2 = "RoW"
+skipFileCopyCrc = "true"
+delMmeBackups = "true"
+skipEraseOrphanedImageHeaders = "true"
+UseSubDirs = "true"
+MetafileChecksum = "08665c23"
+
+#############################################################################
+#
+# MainUnit ImageLayout (9307)
+#
+#############################################################################
+
+[ImageLayout@MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit ImageLayout (9307)"
+
+
+# ATTENTION!
+#           Do not remove the metainformation for the layout!
+#           Else the image headers of not contained images will be killed!
+[MU9307\ImageLayout\ipl]
+ImageType = "Ipl"
+ImageStartAddress = "0x00000000"
+ImageSize = "63264"
+
+[MU9307\ImageLayout\fpga]
+ImageType = "Fpga"
+ImageStartAddress = "0x00040000"
+ImageSize = "746472"
+
+[MU9307\ImageLayout\fpga-emg]
+ImageType = "EmergencyFpga"
+ImageStartAddress = "0x00100000"
+ImageSize = "746472"
+
+[MU9307\ImageLayout\ifs-emg]
+ImageType = "EmergencyIfs"
+ImageStartAddress = "0x001C0000"
+ImageSize = "4666284"
+
+[MU9307\ImageLayout\ifs-root]
+ImageType = "IfsNeededForApplication"
+ImageStartAddress = "0x00780000"
+ImageSize = "36867476"
+
+[MU9307\ImageLayout\efs-extended]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x03800000"
+ImageSize = "23068672"
+
+[MU9307\ImageLayout\efs-system]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x04E00000"
+ImageSize = "20971520"
+
+[MU9307\ImageLayout\efs-persist]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x06200000"
+ImageSize = "30408704"
+
+
+
+#############################################################################
+#
+# MainUnit ImageLayout (9308)
+#
+#############################################################################
+
+[ImageLayout@MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit ImageLayout (9308)"
+
+
+# ATTENTION!
+#           Do not remove the metainformation for the layout!
+#           Else the image headers of not contained images will be killed!
+[MU9308\ImageLayout\ipl]
+ImageType = "Ipl"
+ImageStartAddress = "0x00000000"
+ImageSize = "63264"
+
+[MU9308\ImageLayout\fpga]
+ImageType = "Fpga"
+ImageStartAddress = "0x00040000"
+ImageSize = "746472"
+
+[MU9308\ImageLayout\fpga-emg]
+ImageType = "EmergencyFpga"
+ImageStartAddress = "0x00100000"
+ImageSize = "746472"
+
+[MU9308\ImageLayout\ifs-emg]
+ImageType = "EmergencyIfs"
+ImageStartAddress = "0x001C0000"
+ImageSize = "4666284"
+
+[MU9308\ImageLayout\ifs-root]
+ImageType = "IfsNeededForApplication"
+ImageStartAddress = "0x00780000"
+ImageSize = "36867476"
+
+[MU9308\ImageLayout\efs-extended]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x03800000"
+ImageSize = "23068672"
+
+[MU9308\ImageLayout\efs-system]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x04E00000"
+ImageSize = "20971520"
+
+[MU9308\ImageLayout\efs-persist]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x06200000"
+ImageSize = "30408704"
+
+
+
+#############################################################################
+#
+# MainUnit (9307)
+#
+#############################################################################
+
+[MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9307)"
+scriptPre = "./MU9307/preUpdateScript"
+scriptPreName = "MU-PreScript"
+scriptPreCRC = "910d36"
+scriptPreMaxTime = "20"
+scriptPost = "./MU9307/postUpdateScript"
+scriptPostName = "MU-PostScript"
+scriptPostCRC = "fedb0478"
+scriptPostMaxTime = "60"
+
+
+[MU9307\fpga-emg\41\default\Application]
+Link = "[MU9308\fpga-emg\41\default\Application]"
+
+[MU9307\ifs-emg\41\default\Application]
+Link = "[MU9308\ifs-emg\41\default\Application]"
+
+[MU9307\ifs-root\41\default\Application]
+Link = "[MU9308\ifs-root\41\default\Application]"
+
+[MU9307\efs-system\41\default\Application]
+Link = "[MU9308\efs-system\41\default\Application]"
+
+#############################################################################
+#
+# MainUnit (9308)
+#
+#############################################################################
+
+[MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9308)"
+scriptPre = "./MU9308/preUpdateScript"
+scriptPreName = "MU-PreScript"
+scriptPreCRC = "910d36"
+scriptPreMaxTime = "20"
+scriptPost = "./MU9308/postUpdateScript"
+scriptPostName = "MU-PostScript"
+scriptPostCRC = "fedb0478"
+scriptPostMaxTime = "60"
+
+
+[MU9308\fpga-emg\41\default\Application]
+FileName = "SystemFPGA.hbbin"
+FileSize = "746472"
+CheckSum = "5d59f1f2"
+CheckSum1 = "8bec3ea8"
+Version = "1642"
+AppName = "fpga-emg image"
+FlashStartAddress = "0x00100000"
+
+[MU9308\ifs-emg\41\default\Application]
+FileName = "ifs-emg.ifs"
+FileSize = "4666284"
+CheckSum = "f0093043"
+CheckSum1 = "b9901116"
+CheckSum2 = "ad8498b5"
+CheckSum3 = "3c6ae736"
+CheckSum4 = "bbb6b1ac"
+CheckSum5 = "f85a6ced"
+CheckSum6 = "f7e81d36"
+CheckSum7 = "acbcc2db"
+CheckSum8 = "3302f2ec"
+Version = "30"
+AppName = "ifs-emg image"
+FlashStartAddress = "0x001C0000"
+
+[MU9308\ifs-root\41\default\Application]
+FileName = "ifs-root.ifs"
+FileSize = "36867476"
+CheckSum = "ff781876"
+CheckSum1 = "e4d821dd"
+CheckSum2 = "6ac94dea"
+CheckSum3 = "67ceb57a"
+CheckSum4 = "563ebdca"
+CheckSum5 = "c705133f"
+CheckSum6 = "1d1dabe3"
+CheckSum7 = "a50a450c"
+CheckSum8 = "89a133c5"
+CheckSum9 = "561000b5"
+CheckSum10 = "e5c0caf3"
+CheckSum11 = "6f219d60"
+CheckSum12 = "4f175f04"
+CheckSum13 = "2cebe54f"
+CheckSum14 = "52aa2d78"
+CheckSum15 = "56608977"
+CheckSum16 = "27a6ff9f"
+CheckSum17 = "d81bf3de"
+CheckSum18 = "6bcedf8d"
+CheckSum19 = "e433fa2d"
+CheckSum20 = "ba2216cb"
+CheckSum21 = "3785ea65"
+CheckSum22 = "579c9d9b"
+CheckSum23 = "455c9e0f"
+CheckSum24 = "490a82b1"
+CheckSum25 = "303c25e2"
+CheckSum26 = "6f3ba337"
+CheckSum27 = "1dc9dec9"
+CheckSum28 = "94de2f68"
+CheckSum29 = "fc9e0e89"
+CheckSum30 = "1954b14f"
+CheckSum31 = "779d9e93"
+CheckSum32 = "987f8f00"
+CheckSum33 = "6f7de5f6"
+CheckSum34 = "7dcfa16c"
+CheckSum35 = "808e6256"
+CheckSum36 = "65e24963"
+CheckSum37 = "ee7e620d"
+CheckSum38 = "10f3ca35"
+CheckSum39 = "4909d8fc"
+CheckSum40 = "aac5354"
+CheckSum41 = "c76ecb08"
+CheckSum42 = "2e58470d"
+CheckSum43 = "2de22621"
+CheckSum44 = "79a9694a"
+CheckSum45 = "2ec54ea3"
+CheckSum46 = "c33d639a"
+CheckSum47 = "9c1169d1"
+CheckSum48 = "4660d479"
+CheckSum49 = "f783fa01"
+CheckSum50 = "5a9c8ab8"
+CheckSum51 = "8b3b8080"
+CheckSum52 = "3fe8afe2"
+CheckSum53 = "7823296f"
+CheckSum54 = "f346dbf7"
+CheckSum55 = "738ce7e6"
+CheckSum56 = "9e81d8b2"
+CheckSum57 = "689c28b8"
+CheckSum58 = "b592564c"
+CheckSum59 = "15a71957"
+CheckSum60 = "60000440"
+CheckSum61 = "dee8df15"
+CheckSum62 = "3b15639b"
+CheckSum63 = "383ad1b8"
+CheckSum64 = "afddf36d"
+CheckSum65 = "dcf9518e"
+CheckSum66 = "f8f5d6c0"
+CheckSum67 = "aa4698d9"
+CheckSum68 = "15298927"
+CheckSum69 = "878cc5d0"
+CheckSum70 = "636ebe86"
+Version = "1076"
+InstalledComponent = "sds"
+InstalledVersion = "1.0.0"
+AppName = "ifs-root image"
+FlashStartAddress = "0x00780000"
+
+[MU9308\efs-system\41\default\Application]
+FileName = "efs-system.efs"
+FileSize = "20971520"
+CheckSum = "ebdfa59a"
+CheckSum1 = "cfa71780"
+CheckSum2 = "e6b5ec67"
+CheckSum3 = "2392ad25"
+CheckSum4 = "17ef475b"
+CheckSum5 = "48be1a1b"
+CheckSum6 = "36e7241"
+CheckSum7 = "ec5b9494"
+CheckSum8 = "25b27df1"
+CheckSum9 = "95fc1721"
+CheckSum10 = "d97346fb"
+CheckSum11 = "e5a20908"
+CheckSum12 = "f0c4d017"
+CheckSum13 = "8b53b299"
+CheckSum14 = "ef2cbcfe"
+CheckSum15 = "af033a8f"
+CheckSum16 = "eef9e57e"
+CheckSum17 = "584b29bb"
+CheckSum18 = "9a7e8fc9"
+CheckSum19 = "6d3a2e19"
+CheckSum20 = "6f01ce80"
+CheckSum21 = "5f73266a"
+CheckSum22 = "d3358232"
+CheckSum23 = "6ea39996"
+CheckSum24 = "a0b4c8a"
+CheckSum25 = "136cfcf0"
+CheckSum26 = "8697fada"
+CheckSum27 = "a2998ec3"
+CheckSum28 = "2a91f9ae"
+CheckSum29 = "28b0aaa9"
+CheckSum30 = "ba57d187"
+CheckSum31 = "345557a6"
+CheckSum32 = "8466a2b2"
+CheckSum33 = "abd498f5"
+CheckSum34 = "27f718d4"
+CheckSum35 = "980c2f6f"
+CheckSum36 = "e4ba0da"
+CheckSum37 = "8ccc4d7e"
+CheckSum38 = "64bbc240"
+CheckSum39 = "26ffda17"
+Version = "1076"
+AppName = "efs-system image"
+FlashStartAddress = "0x04E00000"
+
+#############################################################################
+#
+# MainUnit (9307)
+#
+#############################################################################
+
+[fpga@MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9307)"
+
+
+[MU9307\fpga\41\default\Application]
+Link = "[MU9308\fpga\41\default\Application]"
+
+#############################################################################
+#
+# MainUnit (9308)
+#
+#############################################################################
+
+[fpga@MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9308)"
+
+
+[MU9308\fpga\41\default\Application]
+FileName = "SystemFPGA.hbbin"
+FileSize = "746472"
+CheckSum = "216aa13d"
+CheckSum1 = "9e38bf96"
+Version = "2020"
+AppName = "fpga image"
+FlashStartAddress = "0x00040000"

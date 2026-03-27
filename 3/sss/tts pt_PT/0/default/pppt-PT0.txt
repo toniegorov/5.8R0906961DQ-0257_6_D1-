@@ -1,0 +1,37 @@
+﻿# SVOX preproc system-configuration file
+# for SVOX-internal use only
+#
+# Project(s): - AUDI
+#
+# History:
+# 2007.10.15 TPP file fitting to lingware with build in TPP rules for navi and tmc
+
+
+NETWORK CONTEXTEXTENSIONS
+
+
+
+PRODUCTIONS
+
+
+CONTEXTS
+
+CONTEXT DEFAULT =
+.
+
+
+
+
+CONTEXT NAVI =                                       # Target context. To be activated at customer side.
+  ENABLE SYSTEM DEFAULT
+  ENABLE SYSTEM ACRONYMCAPS
+  ENABLE SYSTEM NAVI_ALL_RULES
+  ENABLE SYSTEM NAVI_RULES_PAUSE
+.
+
+CONTEXT TMC =                                       # Target context. To be activated at customer side.
+  ENABLE SYSTEM DEFAULT
+  ENABLE SYSTEM ACRONYMCAPS
+  ENABLE SYSTEM NAVI_ALL_RULES
+  ENABLE SYSTEM NAVI_RULES_PAUSE
+.

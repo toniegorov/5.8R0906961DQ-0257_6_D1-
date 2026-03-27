@@ -1,0 +1,918 @@
+#############################################################################   
+#  
+# This is the description file for the Software Update of Audi components
+#
+#############################################################################
+
+[common]
+release = "HNav_EU_K0257_6_D1"
+vendor = "HBAS"
+variant = "9307"
+variant2 = "9308"
+region = "Europe"
+region2 = "RoW"
+skipFileCopyCrc = "true"
+delMmeBackups = "true"
+skipEraseOrphanedImageHeaders = "true"
+MetafileChecksum = "daf4d9eb"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9331]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9331\MAINAPP\41\default\Application]
+FileName = "9331_41_upd.bin"
+FileSize = "981016"
+CheckSum = "2caa755b"
+CheckSum1 = "65f84253"
+Version = "74"
+AppName = "RU"
+
+[ARU9331\Atmega\41\default\Application]
+FileName = "08062A_checksum.bin"
+FileSize = "10980"
+CheckSum = "e8f931e0"
+Version = "8062"
+AppName = "RU"
+
+[ARU9331\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9331\TUN-E2P\41\default\Application]
+FileName = "9334_D1_4061_V1_0030_checksum.bin"
+FileSize = "3924"
+CheckSum = "83d6942f"
+Version = "1"
+AppName = "RU"
+
+[ARU9331\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "294"
+CheckSum = "91b80bd0"
+Version = "1"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9332]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9332\MAINAPP\41\default\Application]
+FileName = "9332_41_upd.bin"
+FileSize = "987400"
+CheckSum = "a12e4e7d"
+CheckSum1 = "1d970e6b"
+Version = "74"
+AppName = "RU"
+
+[ARU9332\Atmega\41\default\Application]
+FileName = "08062A_checksum.bin"
+FileSize = "10980"
+CheckSum = "e8f931e0"
+Version = "8062"
+AppName = "RU"
+
+[ARU9332\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9332\TUN-E2P\41\default\Application]
+FileName = "9334_D1_4061_V1_0030_checksum.bin"
+FileSize = "3924"
+CheckSum = "83d6942f"
+Version = "1"
+AppName = "RU"
+
+[ARU9332\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "294"
+CheckSum = "91b80bd0"
+Version = "1"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9333]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9333\MAINAPP\41\default\Application]
+FileName = "9333_41_upd.bin"
+FileSize = "1410016"
+CheckSum = "1dc48110"
+CheckSum1 = "873f6a70"
+CheckSum2 = "370cfbf8"
+Version = "74"
+AppName = "RU"
+
+[ARU9333\Atmega\41\default\Application]
+FileName = "08062A_checksum.bin"
+FileSize = "10980"
+CheckSum = "e8f931e0"
+Version = "8062"
+AppName = "RU"
+
+[ARU9333\DAB\41\default\Application]
+FileName = "DabBl1_checksum.bin"
+FileSize = "1752"
+CheckSum = "e58ac4e7"
+Version = "161"
+AppName = "RU"
+
+[ARU9333\DAB\DabBl1_checksum.bin\options]
+CheckSum = "e58ac4e7"
+
+[ARU9333\DAB\DabBl3_checksum.bin\options]
+CheckSum = "18778342"
+
+[ARU9333\DAB\DabArm_checksum.bin\options]
+CheckSum = "db99ac9d"
+
+[ARU9333\DAB\DabCnst_checksum.bin\options]
+CheckSum = "762e0ddb"
+
+[ARU9333\DAB\DabRom_checksum.bin\options]
+CheckSum = "a6b69627"
+
+[ARU9333\DAB\DabThmb_checksum.bin\options]
+CheckSum = "b12235c9"
+
+[ARU9333\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9333\TUN-E2P\41\default\Application]
+FileName = "9334_D1_4061_V1_0030_checksum.bin"
+FileSize = "3924"
+CheckSum = "83d6942f"
+Version = "1"
+AppName = "RU"
+
+[ARU9333\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "294"
+CheckSum = "91b80bd0"
+Version = "1"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9438]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9438\MAINAPP\41\default\Application]
+FileName = "9438_41_upd.bin"
+FileSize = "1003572"
+CheckSum = "4fe88a67"
+CheckSum1 = "8b24664b"
+Version = "94"
+AppName = "RU"
+
+[ARU9438\Atmega\41\default\Application]
+FileName = "10225A_checksum.bin"
+FileSize = "11194"
+CheckSum = "f49992db"
+Version = "66085"
+AppName = "RU"
+
+[ARU9438\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9438\TUN-E2P\41\default\Application]
+FileName = "9470_D0_4061_19_0037_checksum.bin"
+FileSize = "5586"
+CheckSum = "f2a4f195"
+Version = "37"
+AppName = "RU"
+
+[ARU9438\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "318"
+CheckSum = "45ccfec9"
+Version = "1"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9440]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9440\MAINAPP\41\default\Application]
+FileName = "9440_41_upd.bin"
+FileSize = "1796088"
+CheckSum = "be2d2495"
+CheckSum1 = "1ac1e357"
+CheckSum2 = "fd650d69"
+CheckSum3 = "d99357d1"
+Version = "100"
+AppName = "RU"
+
+[ARU9440\Atmega\41\default\Application]
+FileName = "10225A_checksum.bin"
+FileSize = "11194"
+CheckSum = "f49992db"
+Version = "66085"
+AppName = "RU"
+
+[ARU9440\DAB\41\default\Application]
+FileName = "HB_MAX2170_CS_4MB_U_SM_v0.3.2.7_Checksum.bin"
+FileSize = "504646"
+CheckSum = "81eee91d"
+Version = "327"
+AppName = "RU"
+
+[ARU9440\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9440\TUN-E2P\41\default\Application]
+FileName = "9470_D0_4061_19_0037_checksum.bin"
+FileSize = "5586"
+CheckSum = "f2a4f195"
+Version = "37"
+AppName = "RU"
+
+[ARU9440\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "318"
+CheckSum = "45ccfec9"
+Version = "1"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9469]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9469\MAINAPP\41\default\Application]
+FileName = "9469_41_upd.bin"
+FileSize = "1002744"
+CheckSum = "7c9694dd"
+CheckSum1 = "c7e15abb"
+Version = "94"
+AppName = "RU"
+
+[ARU9469\Atmega\41\default\Application]
+FileName = "10225A_checksum.bin"
+FileSize = "11194"
+CheckSum = "f49992db"
+Version = "66085"
+AppName = "RU"
+
+[ARU9469\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9469\TUN-E2P\41\default\Application]
+FileName = "9470_D0_4061_19_0037_checksum.bin"
+FileSize = "5586"
+CheckSum = "f2a4f195"
+Version = "37"
+AppName = "RU"
+
+[ARU9469\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "318"
+CheckSum = "45ccfec9"
+Version = "1"
+AppName = "RU"
+
+#############################################################################   
+#  
+# FJ-TEN DV-05 FEAT2
+#  
+############################################################################# 
+
+[DVD]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="FJ-TEN DV-05 FEAT2"
+
+[DVD\Main\28\default\application]
+FileName = "DV051B20.bin"
+FileSize = "262144"
+CheckSum = "5c658356"
+Version = "17047552"
+AppName = "app.bin"
+
+#############################################################################   
+#  
+# FTEN-DV04FT1
+#  
+############################################################################# 
+
+[DVD]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="FTEN-DV04FT1"
+
+[DVD\Main\14\default\application]
+FileName = "DV041423.bin"
+FileSize = "196608"
+CheckSum = "661bef50"
+Version = "1319680"
+AppName = "app.bin"
+
+#############################################################################   
+#  
+# Internal Telephone
+#  
+############################################################################# 
+
+[IT]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="Internal Telephone"
+
+[IT\NAD\1\default\application]
+FileName = "usf_ac75_rev02003n.usf"
+FileSize = "3634629"
+CheckSum = "f2a358c1"
+CheckSum1 = "ec90c8c8"
+CheckSum2 = "f33257dd"
+CheckSum3 = "2d2550ea"
+CheckSum4 = "79595395"
+CheckSum5 = "1dc1fbe0"
+CheckSum6 = "56301244"
+Version = "2300"
+AppName = "NAD module"
+
+[IT\NAD\2\default\application]
+FileName = "usf_ac75_rev02003n.usf"
+FileSize = "3634629"
+CheckSum = "f2a358c1"
+CheckSum1 = "ec90c8c8"
+CheckSum2 = "f33257dd"
+CheckSum3 = "2d2550ea"
+CheckSum4 = "79595395"
+CheckSum5 = "1dc1fbe0"
+CheckSum6 = "56301244"
+Version = "2300"
+AppName = "NAD module"
+
+[IT\NAD\3\default\application]
+FileName = "usf_ac75_rev02003n.usf"
+FileSize = "3634629"
+CheckSum = "f2a358c1"
+CheckSum1 = "ec90c8c8"
+CheckSum2 = "f33257dd"
+CheckSum3 = "2d2550ea"
+CheckSum4 = "79595395"
+CheckSum5 = "1dc1fbe0"
+CheckSum6 = "56301244"
+Version = "2300"
+AppName = "NAD module"
+
+[IT\NAD\4\default\application]
+FileName = "usf_ac75_rev02003n.usf"
+FileSize = "3634629"
+CheckSum = "f2a358c1"
+CheckSum1 = "ec90c8c8"
+CheckSum2 = "f33257dd"
+CheckSum3 = "2d2550ea"
+CheckSum4 = "79595395"
+CheckSum5 = "1dc1fbe0"
+CheckSum6 = "56301244"
+Version = "2300"
+AppName = "NAD module"
+
+#############################################################################
+#
+# MainUnit ImageLayout (9307)
+#
+#############################################################################
+
+[ImageLayout@MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit ImageLayout (9307)"
+
+
+# ATTENTION!
+#           Do not remove the metainformation for the layout!
+#           Else the image headers of not contained images will be killed!
+[MU9307\ImageLayout\ipl]
+ImageType = "Ipl"
+ImageStartAddress = "0x00000000"
+ImageSize = "63264"
+
+[MU9307\ImageLayout\fpga]
+ImageType = "Fpga"
+ImageStartAddress = "0x00040000"
+ImageSize = "746472"
+
+[MU9307\ImageLayout\fpga-emg]
+ImageType = "EmergencyFpga"
+ImageStartAddress = "0x00100000"
+ImageSize = "746472"
+
+[MU9307\ImageLayout\ifs-emg]
+ImageType = "EmergencyIfs"
+ImageStartAddress = "0x001C0000"
+ImageSize = "4666284"
+
+[MU9307\ImageLayout\ifs-root]
+ImageType = "IfsNeededForApplication"
+ImageStartAddress = "0x00780000"
+ImageSize = "36867924"
+
+[MU9307\ImageLayout\efs-extended]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x03800000"
+ImageSize = "23068672"
+
+[MU9307\ImageLayout\efs-system]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x04E00000"
+ImageSize = "20971520"
+
+[MU9307\ImageLayout\efs-persist]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x06200000"
+ImageSize = "30408704"
+
+
+
+#############################################################################
+#
+# MainUnit ImageLayout (9308)
+#
+#############################################################################
+
+[ImageLayout@MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit ImageLayout (9308)"
+
+
+# ATTENTION!
+#           Do not remove the metainformation for the layout!
+#           Else the image headers of not contained images will be killed!
+[MU9308\ImageLayout\ipl]
+ImageType = "Ipl"
+ImageStartAddress = "0x00000000"
+ImageSize = "63264"
+
+[MU9308\ImageLayout\fpga]
+ImageType = "Fpga"
+ImageStartAddress = "0x00040000"
+ImageSize = "746472"
+
+[MU9308\ImageLayout\fpga-emg]
+ImageType = "EmergencyFpga"
+ImageStartAddress = "0x00100000"
+ImageSize = "746472"
+
+[MU9308\ImageLayout\ifs-emg]
+ImageType = "EmergencyIfs"
+ImageStartAddress = "0x001C0000"
+ImageSize = "4666284"
+
+[MU9308\ImageLayout\ifs-root]
+ImageType = "IfsNeededForApplication"
+ImageStartAddress = "0x00780000"
+ImageSize = "36867924"
+
+[MU9308\ImageLayout\efs-extended]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x03800000"
+ImageSize = "23068672"
+
+[MU9308\ImageLayout\efs-system]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x04E00000"
+ImageSize = "20971520"
+
+[MU9308\ImageLayout\efs-persist]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x06200000"
+ImageSize = "30408704"
+
+
+
+#############################################################################
+#
+# MainUnit (9307)
+#
+#############################################################################
+
+[MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9307)"
+scriptPre = "./MU9307/preUpdateScript"
+scriptPreName = "MU-PreScript"
+scriptPreCRC = "371e563b"
+scriptPreMaxTime = "20"
+scriptPost = "./MU9307/postUpdateScript"
+scriptPostName = "MU-PostScript"
+scriptPostCRC = "fedb0478"
+scriptPostMaxTime = "60"
+
+
+[MU9307\fpga-emg\41\default\Application]
+Link = "[MU9308\fpga-emg\41\default\Application]"
+
+[MU9307\ifs-emg\41\default\Application]
+Link = "[MU9308\ifs-emg\41\default\Application]"
+
+[MU9307\ifs-root\41\default\Application]
+Link = "[MU9308\ifs-root\41\default\Application]"
+
+[MU9307\efs-system\41\default\Application]
+Link = "[MU9308\efs-system\41\default\Application]"
+
+#############################################################################
+#
+# MainUnit (9308)
+#
+#############################################################################
+
+[MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9308)"
+scriptPre = "./MU9308/preUpdateScript"
+scriptPreName = "MU-PreScript"
+scriptPreCRC = "371e563b"
+scriptPreMaxTime = "20"
+scriptPost = "./MU9308/postUpdateScript"
+scriptPostName = "MU-PostScript"
+scriptPostCRC = "fedb0478"
+scriptPostMaxTime = "60"
+
+
+[MU9308\fpga-emg\41\default\Application]
+FileName = "SystemFPGA.hbbin"
+FileSize = "746472"
+CheckSum = "5d59f1f2"
+CheckSum1 = "8bec3ea8"
+Version = "1642"
+AppName = "fpga-emg image"
+FlashStartAddress = "0x00100000"
+
+[MU9308\ifs-emg\41\default\Application]
+FileName = "ifs-emg.ifs"
+FileSize = "4666284"
+CheckSum = "f0093043"
+CheckSum1 = "b9901116"
+CheckSum2 = "ad8498b5"
+CheckSum3 = "3c6ae736"
+CheckSum4 = "bbb6b1ac"
+CheckSum5 = "f85a6ced"
+CheckSum6 = "f7e81d36"
+CheckSum7 = "acbcc2db"
+CheckSum8 = "3302f2ec"
+Version = "30"
+AppName = "ifs-emg image"
+FlashStartAddress = "0x001C0000"
+
+[MU9308\ifs-root\41\default\Application]
+FileName = "ifs-root.ifs"
+FileSize = "36867924"
+CheckSum = "5540235f"
+CheckSum1 = "bb6a39d7"
+CheckSum2 = "1e12bc0f"
+CheckSum3 = "e9a2d40c"
+CheckSum4 = "d5ed524f"
+CheckSum5 = "eeac6461"
+CheckSum6 = "a82d27ad"
+CheckSum7 = "b5ad8f36"
+CheckSum8 = "aacac730"
+CheckSum9 = "d50e5b38"
+CheckSum10 = "6cda63b1"
+CheckSum11 = "be2c62f6"
+CheckSum12 = "d8cf6a1b"
+CheckSum13 = "e46320a7"
+CheckSum14 = "5fe7ad61"
+CheckSum15 = "e31c3483"
+CheckSum16 = "9512ec55"
+CheckSum17 = "8d9670b4"
+CheckSum18 = "23a89d3a"
+CheckSum19 = "aac9d164"
+CheckSum20 = "4fc1fa36"
+CheckSum21 = "b5d92bf"
+CheckSum22 = "bb5b9ae8"
+CheckSum23 = "d3749691"
+CheckSum24 = "b508e1f5"
+CheckSum25 = "b92c5434"
+CheckSum26 = "4c309d53"
+CheckSum27 = "67b6bf6e"
+CheckSum28 = "38165c58"
+CheckSum29 = "2c245a4a"
+CheckSum30 = "703bc3b3"
+CheckSum31 = "16f43653"
+CheckSum32 = "5cf33a01"
+CheckSum33 = "46e84536"
+CheckSum34 = "1c959910"
+CheckSum35 = "2a378725"
+CheckSum36 = "c473c75f"
+CheckSum37 = "c97b0d46"
+CheckSum38 = "bd7d07ee"
+CheckSum39 = "3c8e58f8"
+CheckSum40 = "86d55887"
+CheckSum41 = "35bdb92d"
+CheckSum42 = "413d6632"
+CheckSum43 = "522b32d7"
+CheckSum44 = "585e7411"
+CheckSum45 = "4b23915e"
+CheckSum46 = "4f05e6a8"
+CheckSum47 = "c79375d0"
+CheckSum48 = "31470b53"
+CheckSum49 = "9f36e301"
+CheckSum50 = "62976953"
+CheckSum51 = "4a73ef6"
+CheckSum52 = "aa5d2f66"
+CheckSum53 = "42a10a5a"
+CheckSum54 = "273d30c3"
+CheckSum55 = "f6ae549d"
+CheckSum56 = "4647f8ac"
+CheckSum57 = "34517f69"
+CheckSum58 = "61d5e096"
+CheckSum59 = "38bd5d2b"
+CheckSum60 = "b7227c97"
+CheckSum61 = "b9b5b394"
+CheckSum62 = "aa4a77a"
+CheckSum63 = "978a2c34"
+CheckSum64 = "d421f9cf"
+CheckSum65 = "a402a5d0"
+CheckSum66 = "e42c5e"
+CheckSum67 = "5b54d7af"
+CheckSum68 = "56463934"
+CheckSum69 = "3a4f8585"
+CheckSum70 = "e1a3407d"
+Version = "1044"
+InstalledComponent = "sds"
+InstalledVersion = "1.0.0"
+AppName = "ifs-root image"
+FlashStartAddress = "0x00780000"
+
+[MU9308\efs-system\41\default\Application]
+FileName = "efs-system.efs"
+FileSize = "20971520"
+CheckSum = "52a4335b"
+CheckSum1 = "f529ab92"
+CheckSum2 = "f7d8fe4e"
+CheckSum3 = "957d0be9"
+CheckSum4 = "91fb291d"
+CheckSum5 = "f2d151dc"
+CheckSum6 = "894be22b"
+CheckSum7 = "5ecbbfad"
+CheckSum8 = "2273e266"
+CheckSum9 = "3bb3c19f"
+CheckSum10 = "6c410399"
+CheckSum11 = "959c676a"
+CheckSum12 = "26b07e95"
+CheckSum13 = "4ddc4845"
+CheckSum14 = "e83bedae"
+CheckSum15 = "30629023"
+CheckSum16 = "99ade1d9"
+CheckSum17 = "33c841fb"
+CheckSum18 = "1910fd2b"
+CheckSum19 = "6545685b"
+CheckSum20 = "bea52a04"
+CheckSum21 = "b9fe8fda"
+CheckSum22 = "69ba72ad"
+CheckSum23 = "bf126e11"
+CheckSum24 = "80307595"
+CheckSum25 = "deac2a79"
+CheckSum26 = "ba3a1c2b"
+CheckSum27 = "a380fbdc"
+CheckSum28 = "b3e76734"
+CheckSum29 = "a6247409"
+CheckSum30 = "fe1ddf02"
+CheckSum31 = "cc8d63c6"
+CheckSum32 = "8466a2b2"
+CheckSum33 = "abd498f5"
+CheckSum34 = "27f718d4"
+CheckSum35 = "980c2f6f"
+CheckSum36 = "e4ba0da"
+CheckSum37 = "8ccc4d7e"
+CheckSum38 = "64bbc240"
+CheckSum39 = "26ffda17"
+Version = "1044"
+AppName = "efs-system image"
+FlashStartAddress = "0x04E00000"
+
+#############################################################################
+#
+# MainUnit (9307)
+#
+#############################################################################
+
+[efs-persist@MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9307)"
+
+
+[MU9307\efs-persist\41\default\Application]
+Link = "[MU9308\efs-persist\41\default\Application]"
+
+#############################################################################
+#
+# MainUnit (9308)
+#
+#############################################################################
+
+[efs-persist@MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9308)"
+
+
+[MU9308\efs-persist\41\default\Application]
+FileName = "efs-persist.efs"
+FileSize = "30408704"
+CheckSum = "ada67c62"
+CheckSum1 = "0f0ebbae"
+CheckSum2 = "636919de"
+CheckSum3 = "b0fc00c4"
+CheckSum4 = "d8581415"
+CheckSum5 = "4c9a2fac"
+CheckSum6 = "3b1e1e43"
+CheckSum7 = "028880d3"
+CheckSum8 = "c581ea6e"
+CheckSum9 = "9a4d101f"
+CheckSum10 = "51a316c6"
+CheckSum11 = "d2eb6832"
+CheckSum12 = "7fd5e237"
+CheckSum13 = "b1932a52"
+CheckSum14 = "9c126c04"
+CheckSum15 = "00ae307c"
+CheckSum16 = "575d9d39"
+CheckSum17 = "57851cde"
+CheckSum18 = "6fe3ab79"
+CheckSum19 = "37cecd0c"
+CheckSum20 = "14a16fd4"
+CheckSum21 = "e2118d77"
+CheckSum22 = "02905a95"
+CheckSum23 = "6b27a8b1"
+CheckSum24 = "717b88a1"
+CheckSum25 = "ada75b17"
+CheckSum26 = "bb637c8f"
+CheckSum27 = "67a4b908"
+CheckSum28 = "61dff3b2"
+CheckSum29 = "be7b1b30"
+CheckSum30 = "1fc47d4e"
+CheckSum31 = "7dbeac6a"
+CheckSum32 = "8466a2b2"
+CheckSum33 = "abd498f5"
+CheckSum34 = "27f718d4"
+CheckSum35 = "980c2f6f"
+CheckSum36 = "0e4ba0da"
+CheckSum37 = "8ccc4d7e"
+CheckSum38 = "64bbc240"
+CheckSum39 = "ec8bf88d"
+CheckSum40 = "8d333ef1"
+CheckSum41 = "252af717"
+CheckSum42 = "c22b58ee"
+CheckSum43 = "4ff12d2a"
+CheckSum44 = "19010d0d"
+CheckSum45 = "651d9169"
+CheckSum46 = "39332cfd"
+CheckSum47 = "f97f2a60"
+CheckSum48 = "1a184ded"
+CheckSum49 = "601ce3d0"
+CheckSum50 = "4ad482b1"
+CheckSum51 = "70a28d2e"
+CheckSum52 = "f5540e4b"
+CheckSum53 = "21874124"
+CheckSum54 = "054f1823"
+CheckSum55 = "023cdb7e"
+CheckSum56 = "de5589da"
+CheckSum57 = "7f9d3a2b"
+Version = "1"
+AppName = "efs-persist image"
+FlashStartAddress = "0x06200000"
+
+#############################################################################
+#
+# Main Unit IO controller
+#
+#############################################################################
+
+[MuIOC]
+VendorInfo="HarmanBecker"
+DeviceDescription="Main Unit IO controller"
+NeedMuIocBoloMode = "true"
+NoExclusiveBoloUpdate = "true"
+
+
+[MuIOC\Main\41\default\Application]
+FileName = "V850app.bin"
+FileSize = "589760"
+CheckSum = "a1400e8f"
+CheckSum1 = "b04be5b2"
+Version = "1590"
+AppName = "IO controller"
+
+
+[MuIOC\Main\41\default\Bootloader]
+FileName = "V850bolo.bin"
+FileSize = "65536"
+CheckSum = "ab697ba6"
+Version = "789"
+
+#############################################################################
+#
+# MainUnit (9307)
+#
+#############################################################################
+
+[fpga@MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9307)"
+
+
+[MU9307\fpga\41\default\Application]
+Link = "[MU9308\fpga\41\default\Application]"
+
+#############################################################################
+#
+# MainUnit (9308)
+#
+#############################################################################
+
+[fpga@MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9308)"
+
+
+[MU9308\fpga\41\default\Application]
+FileName = "SystemFPGA.hbbin"
+FileSize = "746472"
+CheckSum = "216aa13d"
+CheckSum1 = "9e38bf96"
+Version = "2020"
+AppName = "fpga image"
+FlashStartAddress = "0x00040000"
+
+#############################################################################
+#
+# MU Consistency
+#
+#############################################################################
+
+[MUConsistency]
+VendorInfo = "HarmanBecker"
+DeviceDescription = "MU Consistency"
+
+[MUConsistency\Data\0\default\File]
+Version = "174"
+Source = "MainUnit-version2.txt"
+FileSize = "1316"
+Destination = "/HBpersistence/SWDL/MainUnit-version2.txt"
+DisplayName = "MU Consistency"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "true"
+UpdateOnlyExisting = "false"
+CheckType = "CRC32_CheckWrittenData"
+CheckSum = "3696603384"

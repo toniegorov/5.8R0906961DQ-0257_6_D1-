@@ -1,0 +1,3766 @@
+#############################################################################   
+#  
+# This is the description file for the Software Update of Audi components
+#
+#############################################################################
+
+[common]
+release = "HNav_EU_K0257_6_D1"
+vendor = "HBAS"
+variant = "9307"
+variant2 = "9308"
+region = "Europe"
+region2 = "RoW"
+skipFileCopyCrc = "true"
+delMmeBackups = "true"
+skipEraseOrphanedImageHeaders = "true"
+MetafileChecksum = "4be0e2a4"
+
+#############################################################################
+#
+# AMPLCPKO
+#
+#############################################################################
+
+[AMPLCPKO]
+VendorInfo="LEAR"
+DeviceDescription="AMPLCPKO"
+
+
+[AMPLCPKO\ST10\3\default\application]
+FileName = "app.bin"
+FileSize = "304846"
+CheckSum = "9f85ca52"
+Version = "30"
+AppName = "Amplifier Application"
+
+[AMPLCPKO\DSP\3\default\application]
+FileName = "dsp.bin"
+FileSize = "193028"
+CheckSum = "4064511"
+Version = "30"
+AppName = "DSP Application"
+
+[AMPLCPKO\ST10\4\default\application]
+FileName = "app.bin"
+FileSize = "304846"
+CheckSum = "9f85ca52"
+Version = "30"
+AppName = "Amplifier Application"
+
+[AMPLCPKO\DSP\4\default\application]
+FileName = "dsp.bin"
+FileSize = "193028"
+CheckSum = "4064511"
+Version = "30"
+AppName = "DSP Application"
+
+[AMPLCPKO\ST10\5\default\application]
+FileName = "app.bin"
+FileSize = "304846"
+CheckSum = "9f85ca52"
+Version = "30"
+AppName = "Amplifier Application"
+
+[AMPLCPKO\DSP\5\default\application]
+FileName = "dsp.bin"
+FileSize = "193028"
+CheckSum = "4064511"
+Version = "30"
+AppName = "DSP Application"
+
+
+[AMPLCPKO\ST10\3\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96976"
+CheckSum = "cf421537"
+Version = "30"
+
+[AMPLCPKO\ST10\4\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96976"
+CheckSum = "cf421537"
+Version = "30"
+
+[AMPLCPKO\ST10\5\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96976"
+CheckSum = "cf421537"
+Version = "30"
+
+#############################################################################
+#
+# AMP_LC_P
+#
+#############################################################################
+
+[AMP_LC_P]
+VendorInfo="LEAR"
+DeviceDescription="AMP_LC_P"
+
+
+[AMP_LC_P\ST10\4\default\application]
+FileName = "app.bin"
+FileSize = "303082"
+CheckSum = "fc7b5ab8"
+Version = "200"
+AppName = "Amplifier Application"
+
+[AMP_LC_P\DSP\4\default\application]
+FileName = "dsp.bin"
+FileSize = "189224"
+CheckSum = "8336757c"
+Version = "200"
+AppName = "DSP Application"
+
+[AMP_LC_P\ST10\9\default\application]
+FileName = "app.bin"
+FileSize = "303082"
+CheckSum = "fc7b5ab8"
+Version = "200"
+AppName = "Amplifier Application"
+
+[AMP_LC_P\DSP\9\default\application]
+FileName = "dsp.bin"
+FileSize = "189224"
+CheckSum = "8336757c"
+Version = "200"
+AppName = "DSP Application"
+
+[AMP_LC_P\ST10\5\default\application]
+FileName = "app.bin"
+FileSize = "303082"
+CheckSum = "7522b140"
+Version = "190"
+AppName = "Amplifier Application"
+
+[AMP_LC_P\DSP\5\default\application]
+FileName = "dsp.bin"
+FileSize = "189224"
+CheckSum = "d8e7b25f"
+Version = "190"
+AppName = "DSP Application"
+
+[AMP_LC_P\ST10\6\default\application]
+FileName = "app.bin"
+FileSize = "303082"
+CheckSum = "7522b140"
+Version = "190"
+AppName = "Amplifier Application"
+
+[AMP_LC_P\DSP\6\default\application]
+FileName = "dsp.bin"
+FileSize = "189224"
+CheckSum = "d8e7b25f"
+Version = "190"
+AppName = "DSP Application"
+
+[AMP_LC_P\ST10\7\default\application]
+FileName = "app.bin"
+FileSize = "303082"
+CheckSum = "7522b140"
+Version = "190"
+AppName = "Amplifier Application"
+
+[AMP_LC_P\DSP\7\default\application]
+FileName = "dsp.bin"
+FileSize = "189224"
+CheckSum = "d8e7b25f"
+Version = "190"
+AppName = "DSP Application"
+
+[AMP_LC_P\ST10\8\default\application]
+FileName = "app.bin"
+FileSize = "303082"
+CheckSum = "7522b140"
+Version = "190"
+AppName = "Amplifier Application"
+
+[AMP_LC_P\DSP\8\default\application]
+FileName = "dsp.bin"
+FileSize = "189224"
+CheckSum = "d8e7b25f"
+Version = "190"
+AppName = "DSP Application"
+
+[AMP_LC_P\ST10\10\default\application]
+FileName = "app.bin"
+FileSize = "303082"
+CheckSum = "7522b140"
+Version = "190"
+AppName = "Amplifier Application"
+
+[AMP_LC_P\DSP\10\default\application]
+FileName = "dsp.bin"
+FileSize = "189224"
+CheckSum = "d8e7b25f"
+Version = "190"
+AppName = "DSP Application"
+
+[AMP_LC_P\ST10\4\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96096"
+CheckSum = "2184b138"
+Version = "200"
+
+[AMP_LC_P\ST10\9\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96096"
+CheckSum = "2184b138"
+Version = "200"
+
+
+[AMP_LC_P\ST10\5\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96096"
+CheckSum = "36f3a480"
+Version = "190"
+
+[AMP_LC_P\ST10\6\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96096"
+CheckSum = "36f3a480"
+Version = "190"
+
+[AMP_LC_P\ST10\7\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96096"
+CheckSum = "36f3a480"
+Version = "190"
+
+[AMP_LC_P\ST10\8\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96096"
+CheckSum = "36f3a480"
+Version = "190"
+
+[AMP_LC_P\ST10\10\default\bootloader]
+FileName = "boot.bin"
+FileSize = "96096"
+CheckSum = "36f3a480"
+Version = "190"
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9331]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9331\MAINAPP\41\default\Application]
+FileName = "9331_41_upd.bin"
+FileSize = "981016"
+CheckSum = "2caa755b"
+CheckSum1 = "65f84253"
+Version = "74"
+AppName = "RU"
+
+[ARU9331\Atmega\41\default\Application]
+FileName = "08062A_checksum.bin"
+FileSize = "10980"
+CheckSum = "e8f931e0"
+Version = "8062"
+AppName = "RU"
+
+[ARU9331\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9331\TUN-E2P\41\default\Application]
+FileName = "9334_D1_4061_V1_0030_checksum.bin"
+FileSize = "3924"
+CheckSum = "83d6942f"
+Version = "1"
+AppName = "RU"
+
+[ARU9331\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "294"
+CheckSum = "91b80bd0"
+Version = "731"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9332]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9332\MAINAPP\41\default\Application]
+FileName = "9332_41_upd.bin"
+FileSize = "987400"
+CheckSum = "a12e4e7d"
+CheckSum1 = "1d970e6b"
+Version = "74"
+AppName = "RU"
+
+[ARU9332\Atmega\41\default\Application]
+FileName = "08062A_checksum.bin"
+FileSize = "10980"
+CheckSum = "e8f931e0"
+Version = "8062"
+AppName = "RU"
+
+[ARU9332\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9332\TUN-E2P\41\default\Application]
+FileName = "9334_D1_4061_V1_0030_checksum.bin"
+FileSize = "3924"
+CheckSum = "83d6942f"
+Version = "1"
+AppName = "RU"
+
+[ARU9332\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "294"
+CheckSum = "91b80bd0"
+Version = "731"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9333]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9333\MAINAPP\41\default\Application]
+FileName = "9333_41_upd.bin"
+FileSize = "1410016"
+CheckSum = "1dc48110"
+CheckSum1 = "873f6a70"
+CheckSum2 = "370cfbf8"
+Version = "74"
+AppName = "RU"
+
+[ARU9333\Atmega\41\default\Application]
+FileName = "08062A_checksum.bin"
+FileSize = "10980"
+CheckSum = "e8f931e0"
+Version = "8062"
+AppName = "RU"
+
+[ARU9333\DAB\41\default\Application]
+FileName = "DabBl1_checksum.bin"
+FileSize = "1752"
+CheckSum = "e58ac4e7"
+Version = "161"
+AppName = "RU"
+
+[ARU9333\DAB\DabBl1_checksum.bin\options]
+CheckSum = "e58ac4e7"
+
+[ARU9333\DAB\DabBl3_checksum.bin\options]
+CheckSum = "18778342"
+
+[ARU9333\DAB\DabArm_checksum.bin\options]
+CheckSum = "db99ac9d"
+
+[ARU9333\DAB\DabCnst_checksum.bin\options]
+CheckSum = "762e0ddb"
+
+[ARU9333\DAB\DabRom_checksum.bin\options]
+CheckSum = "a6b69627"
+
+[ARU9333\DAB\DabThmb_checksum.bin\options]
+CheckSum = "b12235c9"
+
+[ARU9333\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9333\TUN-E2P\41\default\Application]
+FileName = "9334_D1_4061_V1_0030_checksum.bin"
+FileSize = "3924"
+CheckSum = "83d6942f"
+Version = "1"
+AppName = "RU"
+
+[ARU9333\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "294"
+CheckSum = "91b80bd0"
+Version = "731"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9438]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9438\MAINAPP\41\default\Application]
+FileName = "9438_41_upd.bin"
+FileSize = "1005324"
+CheckSum = "29608685"
+CheckSum1 = "e435829c"
+Version = "134"
+AppName = "RU"
+
+[ARU9438\Atmega\41\default\Application]
+FileName = "10225A_checksum.bin"
+FileSize = "11194"
+CheckSum = "f49992db"
+Version = "66085"
+AppName = "RU"
+
+[ARU9438\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9438\TUN-E2P\41\default\Application]
+FileName = "9470_D0_4061_19_0053_checksum.bin"
+FileSize = "5586"
+CheckSum = "295fccaa"
+Version = "53"
+AppName = "RU"
+
+[ARU9438\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "297"
+CheckSum = "b38eb1ec"
+Version = "790"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9440]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9440\MAINAPP\41\default\Application]
+FileName = "9440_41_upd.bin"
+FileSize = "1804084"
+CheckSum = "b5ccb638"
+CheckSum1 = "c7f87ff8"
+CheckSum2 = "2c9662b"
+CheckSum3 = "3690fe71"
+Version = "151"
+AppName = "RU"
+
+[ARU9440\Atmega\41\default\Application]
+FileName = "10225A_checksum.bin"
+FileSize = "11194"
+CheckSum = "f49992db"
+Version = "66085"
+AppName = "RU"
+
+[ARU9440\DAB\41\default\Application]
+FileName = "HB_MAX2170_CS_4MB_U_SM_v0.3.3.10_Checksum.bin"
+FileSize = "548618"
+CheckSum = "7d62faba"
+CheckSum1 = "5cac3318"
+Version = "197386"
+AppName = "RU"
+
+[ARU9440\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9440\TUN-E2P\41\default\Application]
+FileName = "9470_D0_4061_19_0053_checksum.bin"
+FileSize = "5586"
+CheckSum = "295fccaa"
+Version = "53"
+AppName = "RU"
+
+[ARU9440\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "339"
+CheckSum = "cbb1c2f1"
+Version = "830"
+AppName = "RU"
+
+#############################################################################
+#
+# RU
+#
+#############################################################################
+
+[ARU9469]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="RU"
+
+
+[ARU9469\MAINAPP\41\default\Application]
+FileName = "9469_41_upd.bin"
+FileSize = "1005744"
+CheckSum = "20566def"
+CheckSum1 = "c1b7339e"
+Version = "134"
+AppName = "RU"
+
+[ARU9469\Atmega\41\default\Application]
+FileName = "10225A_checksum.bin"
+FileSize = "11194"
+CheckSum = "f49992db"
+Version = "66085"
+AppName = "RU"
+
+[ARU9469\Inic\41\default\Application]
+FileName = "C1_OS81050_FW_V01_10_08_CS_V02_02_10_checksum.ipf"
+FileSize = "122014"
+CheckSum = "fa06945"
+Version = "17827856"
+AppName = "RU"
+
+[ARU9469\TUN-E2P\41\default\Application]
+FileName = "9470_D0_4061_19_0053_checksum.bin"
+FileSize = "5586"
+CheckSum = "295fccaa"
+Version = "53"
+AppName = "RU"
+
+[ARU9469\TNR\41\default\Application]
+FileName = "rutnrref.csv"
+FileSize = "297"
+CheckSum = "b38eb1ec"
+Version = "790"
+AppName = "RU"
+
+#############################################################################
+#
+# Premium Sound
+#
+#############################################################################
+
+[BO_D3]
+VendorInfo="ASK Industries Gmbh"
+DeviceDescription="Premium Sound"
+
+[BO_D3\MAIN\8\default\Application]
+FileName = "auxxx_ass3g_app_sound_load.bin"
+FileSize = "491520"
+CheckSum = "984b062e"
+Version = "120"
+AppName = "Premium App"
+
+[BO_D3\MAIN\8\default\Bootloader]
+FileName = "auxxx_ass3g_bolo.bin"
+FileSize = "28672"
+CheckSum = "942a10bc"
+Version = "80"
+
+#############################################################################
+#
+# Premium Sound
+#
+#############################################################################
+
+[BO_Q7]
+VendorInfo="ASK Industries Gmbh"
+DeviceDescription="Premium Sound"
+
+[BO_Q7\MAIN\30\default\Application]
+FileName = "auxxx_ass3g_app_sound_load.bin"
+FileSize = "491520"
+CheckSum = "352c2e3e"
+Version = "110"
+AppName = "Premium App"
+
+[BO_Q7\MAIN\30\default\Bootloader]
+FileName = "auxxx_ass3g_bolo.bin"
+FileSize = "28672"
+CheckSum = "13799f2f"
+Version = "80"
+
+#############################################################################
+#
+# BTHS
+#
+#############################################################################
+
+[BTHS]
+VendorInfo="Peiker"
+DeviceDescription="BTHS"
+
+
+[BTHS\BTHS_SU_1\1\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_1"
+
+[BTHS\BTHS_SU_2\1\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_2"
+
+[BTHS\BTHS_Core\1\default\application]
+FileName = "CoreApp.bin"
+FileSize = "581337"
+CheckSum = "4d5420a9"
+CheckSum1 = "efe68af6"
+Version = "400"
+AppName = "BTHS_Core"
+
+[BTHS\BTHS_T9\1\default\application]
+FileName = "T9_LDB.bin"
+FileSize = "468217"
+CheckSum = "a3954bfb"
+Version = "400"
+AppName = "BTHS_T9"
+
+[BTHS\BTHS_HMI\1\default\application]
+FileName = "HMI.bin"
+FileSize = "610905"
+CheckSum = "d5afce0c"
+CheckSum1 = "96722d4"
+Version = "400"
+AppName = "BTHS_HMI"
+
+[BTHS\BTHS_SU_1\18\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_1"
+
+[BTHS\BTHS_SU_2\18\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_2"
+
+[BTHS\BTHS_Core\18\default\application]
+FileName = "CoreApp.bin"
+FileSize = "581337"
+CheckSum = "4d5420a9"
+CheckSum1 = "efe68af6"
+Version = "400"
+AppName = "BTHS_Core"
+
+[BTHS\BTHS_T9\18\default\application]
+FileName = "T9_LDB.bin"
+FileSize = "468217"
+CheckSum = "a3954bfb"
+Version = "400"
+AppName = "BTHS_T9"
+
+[BTHS\BTHS_HMI\18\default\application]
+FileName = "HMI.bin"
+FileSize = "610905"
+CheckSum = "d5afce0c"
+CheckSum1 = "96722d4"
+Version = "400"
+AppName = "BTHS_HMI"
+
+[BTHS\BTHS_SU_1\19\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_1"
+
+[BTHS\BTHS_SU_2\19\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_2"
+
+[BTHS\BTHS_Core\19\default\application]
+FileName = "CoreApp.bin"
+FileSize = "581337"
+CheckSum = "4d5420a9"
+CheckSum1 = "efe68af6"
+Version = "400"
+AppName = "BTHS_Core"
+
+[BTHS\BTHS_T9\19\default\application]
+FileName = "T9_LDB.bin"
+FileSize = "468217"
+CheckSum = "a3954bfb"
+Version = "400"
+AppName = "BTHS_T9"
+
+[BTHS\BTHS_HMI\19\default\application]
+FileName = "HMI.bin"
+FileSize = "610905"
+CheckSum = "d5afce0c"
+CheckSum1 = "96722d4"
+Version = "400"
+AppName = "BTHS_HMI"
+
+[BTHS\BTHS_SU_1\20\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_1"
+
+[BTHS\BTHS_SU_2\20\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_2"
+
+[BTHS\BTHS_Core\20\default\application]
+FileName = "CoreApp.bin"
+FileSize = "581337"
+CheckSum = "4d5420a9"
+CheckSum1 = "efe68af6"
+Version = "400"
+AppName = "BTHS_Core"
+
+[BTHS\BTHS_T9\20\default\application]
+FileName = "T9_LDB.bin"
+FileSize = "468217"
+CheckSum = "a3954bfb"
+Version = "400"
+AppName = "BTHS_T9"
+
+[BTHS\BTHS_HMI\20\default\application]
+FileName = "HMI.bin"
+FileSize = "610905"
+CheckSum = "d5afce0c"
+CheckSum1 = "96722d4"
+Version = "400"
+AppName = "BTHS_HMI"
+
+[BTHS\BTHS_SU_1\22\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_1"
+
+[BTHS\BTHS_SU_2\22\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_2"
+
+[BTHS\BTHS_Core\22\default\application]
+FileName = "CoreApp.bin"
+FileSize = "581337"
+CheckSum = "4d5420a9"
+CheckSum1 = "efe68af6"
+Version = "400"
+AppName = "BTHS_Core"
+
+[BTHS\BTHS_T9\22\default\application]
+FileName = "T9_LDB.bin"
+FileSize = "468217"
+CheckSum = "a3954bfb"
+Version = "400"
+AppName = "BTHS_T9"
+
+[BTHS\BTHS_HMI\22\default\application]
+FileName = "HMI.bin"
+FileSize = "610905"
+CheckSum = "d5afce0c"
+CheckSum1 = "96722d4"
+Version = "400"
+AppName = "BTHS_HMI"
+
+[BTHS\BTHS_SU_1\24\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_1"
+
+[BTHS\BTHS_SU_2\24\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_2"
+
+[BTHS\BTHS_Core\24\default\application]
+FileName = "CoreApp.bin"
+FileSize = "581337"
+CheckSum = "4d5420a9"
+CheckSum1 = "efe68af6"
+Version = "400"
+AppName = "BTHS_Core"
+
+[BTHS\BTHS_T9\24\default\application]
+FileName = "T9_LDB.bin"
+FileSize = "468217"
+CheckSum = "a3954bfb"
+Version = "400"
+AppName = "BTHS_T9"
+
+[BTHS\BTHS_HMI\24\default\application]
+FileName = "HMI.bin"
+FileSize = "610905"
+CheckSum = "d5afce0c"
+CheckSum1 = "96722d4"
+Version = "400"
+AppName = "BTHS_HMI"
+
+[BTHS\BTHS_SU_1\25\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_1"
+
+[BTHS\BTHS_SU_2\25\default\application]
+FileName = "SwUpd.bin"
+FileSize = "204913"
+CheckSum = "7222d532"
+Version = "280"
+AppName = "BTHS_SU_2"
+
+[BTHS\BTHS_Core\25\default\application]
+FileName = "CoreApp.bin"
+FileSize = "581337"
+CheckSum = "4d5420a9"
+CheckSum1 = "efe68af6"
+Version = "400"
+AppName = "BTHS_Core"
+
+[BTHS\BTHS_T9\25\default\application]
+FileName = "T9_LDB.bin"
+FileSize = "468217"
+CheckSum = "a3954bfb"
+Version = "400"
+AppName = "BTHS_T9"
+
+[BTHS\BTHS_HMI\25\default\application]
+FileName = "HMI.bin"
+FileSize = "610905"
+CheckSum = "d5afce0c"
+CheckSum1 = "96722d4"
+Version = "400"
+AppName = "BTHS_HMI"
+
+#############################################################################
+#
+# Bose Amplifier 6000NXTV2
+#
+#############################################################################
+
+[BoseG3_Q7]
+VendorInfo = "Bose Automotive GmbH"
+DeviceDescription = "Bose Amplifier 6000NXTV2"
+
+[BoseG3_Q7\DSP1\0\default\Application]
+FileName = "6000NXTV2_001200_Q7_DSP1.bin"
+FileSize = "158430"
+CheckSum = "D930A736"
+Version = "45"
+AppName = "DSP1 Application"
+[BoseG3_Q7\DSP1\1\default\Application]
+Link = "[BoseG3_Q7\DSP1\0\default\Application]"
+[BoseG3_Q7\DSP1\2\default\Application]
+Link = "[BoseG3_Q7\DSP1\0\default\Application]"
+[BoseG3_Q7\DSP1\3\default\Application]
+Link = "[BoseG3_Q7\DSP1\0\default\Application]"
+[BoseG3_Q7\DSP1\4\default\Application]
+Link = "[BoseG3_Q7\DSP1\0\default\Application]"
+
+[BoseG3_Q7\FFDB\0\default\Application]
+FileName = "6000NXTV2_001200_Q7_FFDB.bin"
+FileSize = "10190"
+CheckSum = "5FD70370"
+Version = "45"
+AppName = "Flash Database"
+[BoseG3_Q7\FFDB\1\default\Application]
+Link = "[BoseG3_Q7\FFDB\0\default\Application]"
+[BoseG3_Q7\FFDB\2\default\Application]
+Link = "[BoseG3_Q7\FFDB\0\default\Application]"
+[BoseG3_Q7\FFDB\3\default\Application]
+Link = "[BoseG3_Q7\FFDB\0\default\Application]"
+[BoseG3_Q7\FFDB\4\default\Application]
+Link = "[BoseG3_Q7\FFDB\0\default\Application]"
+
+[BoseG3_Q7\MAIN\0\default\Application]
+FileName = "6000NXTV2_001200_Q7_MAIN.bin"
+FileSize = "322002"
+CheckSum = "2528031E"
+Version = "45"
+AppName = "Micro Main Application"
+[BoseG3_Q7\MAIN\1\default\Application]
+Link = "[BoseG3_Q7\MAIN\0\default\Application]"
+[BoseG3_Q7\MAIN\2\default\Application]
+Link = "[BoseG3_Q7\MAIN\0\default\Application]"
+[BoseG3_Q7\MAIN\3\default\Application]
+Link = "[BoseG3_Q7\MAIN\0\default\Application]"
+[BoseG3_Q7\MAIN\4\default\Application]
+Link = "[BoseG3_Q7\MAIN\0\default\Application]"
+
+[BoseG3_Q7\PIC\0\default\Application]
+FileName = "6000NXTV2_001200_Q7_PIC.bin"
+FileSize = "6692"
+CheckSum = "7DC361B5"
+Version = "10"
+AppName = "PIC Application"
+[BoseG3_Q7\PIC\1\default\Application]
+Link = "[BoseG3_Q7\PIC\0\default\Application]"
+[BoseG3_Q7\PIC\2\default\Application]
+Link = "[BoseG3_Q7\PIC\0\default\Application]"
+[BoseG3_Q7\PIC\3\default\Application]
+Link = "[BoseG3_Q7\PIC\0\default\Application]"
+[BoseG3_Q7\PIC\4\default\Application]
+Link = "[BoseG3_Q7\PIC\0\default\Application]"
+
+[BoseG3_Q7\VDB\0\default\Application]
+FileName = "6000NXTV2_001200_Q7_VDB_AU716_L_LHD.bin"
+FileSize = "252"
+CheckSum = "102663EB"
+Version = "45"
+AppName = "Version Database (AU716_L_LHD - Default)"
+[BoseG3_Q7\VDB\1\default\Application]
+Link = "[BoseG3_Q7\VDB\0\default\Application]"
+[BoseG3_Q7\VDB\2\default\Application]
+Link = "[BoseG3_Q7\VDB\0\default\Application]"
+[BoseG3_Q7\VDB\3\default\Application]
+Link = "[BoseG3_Q7\VDB\0\default\Application]"
+[BoseG3_Q7\VDB\4\default\Application]
+Link = "[BoseG3_Q7\VDB\0\default\Application]"
+
+[BoseG3_Q7\BTLDR\0\default\Bootloader]
+FileName = "6000NXTV2_001200_Q7_BTLDR.bin"
+FileSize = "16768"
+CheckSum = "86835ACF"
+Version = "13"
+AppName = "Micro Boot Application"
+[BoseG3_Q7\BTLDR\1\default\Bootloader]
+Link = "[BoseG3_Q7\BTLDR\0\default\Bootloader]"
+[BoseG3_Q7\BTLDR\2\default\Bootloader]
+Link = "[BoseG3_Q7\BTLDR\0\default\Bootloader]"
+[BoseG3_Q7\BTLDR\3\default\Bootloader]
+Link = "[BoseG3_Q7\BTLDR\0\default\Bootloader]"
+[BoseG3_Q7\BTLDR\4\default\Bootloader]
+Link = "[BoseG3_Q7\BTLDR\0\default\Bootloader]"
+
+#############################################################################
+#
+# Bose DSP Amplifier
+#
+#############################################################################
+
+[DSP_716_G3]
+VendorInfo="Bose Automotive Systems Division"
+DeviceDescription="Bose DSP Amplifier"
+DangerousBoloUpdate="true"
+NoExclusiveBoloUpdate="true"
+
+
+[DSP_716_G3\M\1\default\application]
+FileName = "AU716_6000_CustApp.img"
+FileSize = "237058"
+CheckSum = "8a51be4a"
+Version = "100"
+AppName = "Amplifier Application"
+
+
+[DSP_716_G3\P\1\default\application]
+FileName = "PIC_Reprogram.img"
+FileSize = "2218"
+CheckSum = "5b3b65c9"
+Version = "26"
+AppName = "PIC Application"
+
+
+[DSP_716_G3\T\1\default\application]
+FileName = "relocate_eeprom.img"
+FileSize = "55320"
+CheckSum = "5c0e69f2"
+Version = "100"
+AppName = "Loadable Tuning Database"
+
+
+
+[DSP_716_G3\M\1\default\bootloader]
+FileName = "AU716_6000_CustBoot.img"
+FileSize = "52262"
+CheckSum = "5f954f43"
+Version = "60"
+AppName = "Boot Application"
+
+
+
+#############################################################################
+#
+# Bose DSP Amplifier
+#
+#############################################################################
+
+[DSP_D3_G3]
+VendorInfo="Bose Automotive Systems Division"
+DeviceDescription="Bose DSP Amplifier"
+DangerousBoloUpdate="true"
+NoExclusiveBoloUpdate="true"
+
+
+[DSP_D3_G3\M\1\default\application]
+FileName = "D3_6000_CustApp.img"
+FileSize = "236956"
+CheckSum = "ce0db7f1"
+Version = "100"
+AppName = "Amplifier Application"
+
+
+[DSP_D3_G3\P\1\default\application]
+FileName = "PIC_Reprogram.img"
+FileSize = "2218"
+CheckSum = "5b3b65c9"
+Version = "26"
+AppName = "PIC Application"
+
+
+[DSP_D3_G3\T\1\default\application]
+FileName = "relocate_eeprom.img"
+FileSize = "55320"
+CheckSum = "d180ae"
+Version = "100"
+AppName = "Loadable Tuning Database"
+
+
+
+[DSP_D3_G3\M\1\default\bootloader]
+FileName = "D3_6000_CustBoot.img"
+FileSize = "52262"
+CheckSum = "c923962d"
+Version = "60"
+AppName = "Boot Application"
+
+
+
+#############################################################################
+#
+# Bose DSP Amplifier
+#
+#############################################################################
+
+[DSP_G3_C6]
+VendorInfo="Bose Automotive Systems Division"
+DeviceDescription="Bose DSP Amplifier"
+DangerousBoloUpdate="true"
+NoExclusiveBoloUpdate="true"
+
+
+[DSP_G3_C6\M\1\default\application]
+FileName = "C6_6000_CustApp.img"
+FileSize = "237444"
+CheckSum = "e6895e94"
+Version = "100"
+AppName = "Amplifier Application"
+
+
+[DSP_G3_C6\P\1\default\application]
+FileName = "PIC_Reprogram.img"
+FileSize = "2218"
+CheckSum = "5b3b65c9"
+Version = "26"
+AppName = "PIC Application"
+
+
+[DSP_G3_C6\T\1\default\application]
+FileName = "relocate_eeprom.img"
+FileSize = "55320"
+CheckSum = "c06c8332"
+Version = "100"
+AppName = "Loadable Tuning Database"
+
+
+
+[DSP_G3_C6\M\1\default\bootloader]
+FileName = "C6_6000_CustBoot.img"
+FileSize = "52332"
+CheckSum = "1e90f374"
+Version = "60"
+AppName = "Boot Application"
+
+
+
+#############################################################################
+#
+# DU7 High
+#
+#############################################################################
+
+[DU9356]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="DU7 High"
+
+
+[DU9356\Front\43\default\Application]
+FileName = "08141A_9356_D3_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "92c5e07e"
+Version = "306"
+AppName = "Atmega"
+
+[DU9356\Left\43\default\Application]
+FileName = "08141A_9356_D3_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "92c5e07e"
+Version = "306"
+AppName = "Atmega"
+
+[DU9356\Right\43\default\Application]
+FileName = "08141A_9356_D3_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "92c5e07e"
+Version = "306"
+AppName = "Atmega"
+
+[DU9356\Front\42\default\Application]
+FileName = "08141A_9356_D2_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "9c54c96c"
+Version = "306"
+AppName = "Atmega"
+
+[DU9356\Left\42\default\Application]
+FileName = "08141A_9356_D2_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "9c54c96c"
+Version = "306"
+AppName = "Atmega"
+
+[DU9356\Right\42\default\Application]
+FileName = "08141A_9356_D2_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "9c54c96c"
+Version = "306"
+AppName = "Atmega"
+
+[DU9356\Front\41\default\Application]
+FileName = "08141A_9356_D1_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "c297439b"
+Version = "306"
+AppName = "Atmega"
+
+[DU9356\Left\41\default\Application]
+FileName = "08141A_9356_D1_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "c297439b"
+Version = "306"
+AppName = "Atmega"
+
+[DU9356\Right\41\default\Application]
+FileName = "08141A_9356_D1_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "c297439b"
+Version = "306"
+AppName = "Atmega"
+
+#############################################################################
+#
+# DU7 High Alu
+#
+#############################################################################
+
+[DU9357]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="DU7 High Alu"
+
+
+[DU9357\Front\43\default\Application]
+FileName = "08141A_9357_D3_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "514019b"
+Version = "306"
+AppName = "Atmega"
+
+[DU9357\Left\43\default\Application]
+FileName = "08141A_9357_D3_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "514019b"
+Version = "306"
+AppName = "Atmega"
+
+[DU9357\Right\43\default\Application]
+FileName = "08141A_9357_D3_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "514019b"
+Version = "306"
+AppName = "Atmega"
+
+[DU9357\Front\42\default\Application]
+FileName = "08141A_9357_D2_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "b852889"
+Version = "306"
+AppName = "Atmega"
+
+[DU9357\Left\42\default\Application]
+FileName = "08141A_9357_D2_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "b852889"
+Version = "306"
+AppName = "Atmega"
+
+[DU9357\Right\42\default\Application]
+FileName = "08141A_9357_D2_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "b852889"
+Version = "306"
+AppName = "Atmega"
+
+[DU9357\Front\41\default\Application]
+FileName = "08141A_9357_D1_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "5546a27e"
+Version = "306"
+AppName = "Atmega"
+
+[DU9357\Left\41\default\Application]
+FileName = "08141A_9357_D1_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "5546a27e"
+Version = "306"
+AppName = "Atmega"
+
+[DU9357\Right\41\default\Application]
+FileName = "08141A_9357_D1_0306_AVR_3010_update.bin"
+FileSize = "12303"
+CheckSum = "5546a27e"
+Version = "306"
+AppName = "Atmega"
+
+#############################################################################
+#
+# DU7 High
+#
+#############################################################################
+
+[DU9466]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="DU7 High"
+
+
+[DU9466\Front\21\default\Application]
+FileName = "11201A_9466_B1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "7e52f07b"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Left\21\default\Application]
+FileName = "11201A_9466_B1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "7e52f07b"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Right\21\default\Application]
+FileName = "11201A_9466_B1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "7e52f07b"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Front\31\default\Application]
+FileName = "11201A_9466_C1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "d447a7e0"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Left\31\default\Application]
+FileName = "11201A_9466_C1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "d447a7e0"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Right\31\default\Application]
+FileName = "11201A_9466_C1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "d447a7e0"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Front\41\default\Application]
+FileName = "11201A_9466_D1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "eb4938c6"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Left\41\default\Application]
+FileName = "11201A_9466_D1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "eb4938c6"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Right\41\default\Application]
+FileName = "11201A_9466_D1_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "eb4938c6"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Front\42\default\Application]
+FileName = "11201A_9466_D2_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "f1689aea"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Left\42\default\Application]
+FileName = "11201A_9466_D2_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "f1689aea"
+Version = "98"
+AppName = "Atmega"
+
+[DU9466\Right\42\default\Application]
+FileName = "11201A_9466_D2_0098_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "f1689aea"
+Version = "98"
+AppName = "Atmega"
+
+#############################################################################
+#
+# DU7 High
+#
+#############################################################################
+
+[DUA130]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="DU7 High"
+
+
+[DUA130\Front\21\default\Application]
+FileName = "11133A_A130_B1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "e5cead79"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Left\21\default\Application]
+FileName = "11133A_A130_B1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "e5cead79"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Right\21\default\Application]
+FileName = "11133A_A130_B1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "e5cead79"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Front\31\default\Application]
+FileName = "11133A_A130_C1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "5864fdf5"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Left\31\default\Application]
+FileName = "11133A_A130_C1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "5864fdf5"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Right\31\default\Application]
+FileName = "11133A_A130_C1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "5864fdf5"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Front\32\default\Application]
+FileName = "11133A_A130_C2_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "c87816c0"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Left\32\default\Application]
+FileName = "11133A_A130_C2_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "c87816c0"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Right\32\default\Application]
+FileName = "11133A_A130_C2_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "c87816c0"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Front\41\default\Application]
+FileName = "11133A_A130_D1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "4a1dc435"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Left\41\default\Application]
+FileName = "11133A_A130_D1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "4a1dc435"
+Version = "104"
+AppName = "Atmega"
+
+[DUA130\Right\41\default\Application]
+FileName = "11133A_A130_D1_0104_AVR_4010_update.bin"
+FileSize = "104463"
+CheckSum = "4a1dc435"
+Version = "104"
+AppName = "Atmega"
+
+#############################################################################   
+#  
+# FJ-TEN DV-05 FEAT2
+#  
+############################################################################# 
+
+[DVD]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="FJ-TEN DV-05 FEAT2"
+
+[DVD\Main\28\default\application]
+FileName = "DV051B20.bin"
+FileSize = "262144"
+CheckSum = "5c658356"
+Version = "17047552"
+AppName = "app.bin"
+
+#############################################################################   
+#  
+# FTEN-DV04FT1
+#  
+############################################################################# 
+
+[DVD]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="FTEN-DV04FT1"
+
+[DVD\Main\14\default\application]
+FileName = "DV041423.bin"
+FileSize = "196608"
+CheckSum = "661bef50"
+Version = "1319680"
+AppName = "app.bin"
+
+#############################################################################
+#
+# MP3 CD-Changer
+#
+#############################################################################
+[IDC_3G]
+VendorInfo="Panasonic"
+DeviceDescription="CD-Changer"
+DelayDownloadAvailable="true"
+
+[IDC_3G\IDC\41\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\42\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\43\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\44\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\45\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\46\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\47\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\48\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\49\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\50\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\51\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\52\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\53\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\54\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\55\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+[IDC_3G\IDC\56\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "799874"
+Checksum = "88fcbb86"
+Checksum1 = "c3b9018e"
+
+Version = "0050"
+AppName = "IDC_3G"
+
+#############################################################################   
+#  
+# IDC_APN
+#  
+############################################################################# 
+
+[IDC_APN]
+VendorInfo="ALPINE"
+DeviceDescription="IDC_APN"
+DelayDownloadAvailable="true"
+
+[IDC_APN\APN_APPL\0\default\application]
+FileName = "app.bin"
+FileSize = "729088"
+CheckSum = "18bb7925"
+CheckSum1 = "ce1a125b"
+Version = "140"
+AppName = "IDC_APN"
+
+[IDC_APN\APN_APPL\31\default\application]
+FileName = "app.bin"
+FileSize = "729088"
+CheckSum = "18bb7925"
+CheckSum1 = "ce1a125b"
+Version = "140"
+AppName = "IDC_APN"
+
+[IDC_APN\APN_APPL\41\default\application]
+FileName = "app.bin"
+FileSize = "729088"
+CheckSum = "18bb7925"
+CheckSum1 = "ce1a125b"
+Version = "140"
+AppName = "IDC_APN"
+
+[IDC_APN\APN_APPL\42\default\application]
+FileName = "app.bin"
+FileSize = "729088"
+CheckSum = "18bb7925"
+CheckSum1 = "ce1a125b"
+Version = "140"
+AppName = "IDC_APN"
+
+[IDC_APN\APN_APPL\43\default\application]
+FileName = "app.bin"
+FileSize = "729088"
+CheckSum = "18bb7925"
+CheckSum1 = "ce1a125b"
+Version = "140"
+AppName = "IDC_APN"
+
+[IDC_APN\APN_APPL\44\default\application]
+FileName = "app.bin"
+FileSize = "729088"
+CheckSum = "18bb7925"
+CheckSum1 = "ce1a125b"
+Version = "140"
+AppName = "IDC_APN"
+
+[IDC_APN\APN_APPL\0\default\bootloader]
+FileName = "boot.bin"
+FileSize = "221184"
+CheckSum = "1acb2d6e"
+Version = "140"
+
+[IDC_APN\APN_APPL\31\default\bootloader]
+FileName = "boot.bin"
+FileSize = "221184"
+CheckSum = "1acb2d6e"
+Version = "140"
+
+[IDC_APN\APN_APPL\41\default\bootloader]
+FileName = "boot.bin"
+FileSize = "221184"
+CheckSum = "1acb2d6e"
+Version = "140"
+
+[IDC_APN\APN_APPL\42\default\bootloader]
+FileName = "boot.bin"
+FileSize = "221184"
+CheckSum = "1acb2d6e"
+Version = "140"
+
+[IDC_APN\APN_APPL\43\default\bootloader]
+FileName = "boot.bin"
+FileSize = "221184"
+CheckSum = "1acb2d6e"
+Version = "140"
+
+[IDC_APN\APN_APPL\44\default\bootloader]
+FileName = "boot.bin"
+FileSize = "221184"
+CheckSum = "1acb2d6e"
+Version = "140"
+
+
+#############################################################################
+#
+# MP3 CD-Changer
+#
+#############################################################################
+
+[IDC_UDF]
+VendorInfo="Panasonic"
+DeviceDescription="CD-Changer"
+DelayDownloadAvailable="true"
+
+
+[IDC_UDF\IDC\21\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\22\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\23\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\24\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\31\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\32\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\33\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\34\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\41\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\42\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\43\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\44\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\45\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\46\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\47\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\48\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\49\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\50\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\51\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\52\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\53\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\54\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\55\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+[IDC_UDF\IDC\56\default\application]
+FileName = "U_App_C2_0.bin"
+FileSize = "1343600"
+Checksum = "5cc39bec"
+Checksum1 = "ef418906"
+Checksum2 = "7903d407"
+Version = "0490"
+AppName = "IDC_UDF"
+
+#############################################################################   
+#  
+# Internal Telephone
+#  
+############################################################################# 
+
+[IT]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="Internal Telephone"
+
+[IT\NAD\1\default\application]
+FileName = "usf_ac75_rev02003n.usf"
+FileSize = "3634629"
+CheckSum = "f2a358c1"
+CheckSum1 = "ec90c8c8"
+CheckSum2 = "f33257dd"
+CheckSum3 = "2d2550ea"
+CheckSum4 = "79595395"
+CheckSum5 = "1dc1fbe0"
+CheckSum6 = "56301244"
+Version = "2300"
+AppName = "NAD module"
+
+[IT\NAD\2\default\application]
+FileName = "usf_ac75_rev02003n.usf"
+FileSize = "3634629"
+CheckSum = "f2a358c1"
+CheckSum1 = "ec90c8c8"
+CheckSum2 = "f33257dd"
+CheckSum3 = "2d2550ea"
+CheckSum4 = "79595395"
+CheckSum5 = "1dc1fbe0"
+CheckSum6 = "56301244"
+Version = "2300"
+AppName = "NAD module"
+
+[IT\NAD\3\default\application]
+FileName = "usf_ac75_rev02003n.usf"
+FileSize = "3634629"
+CheckSum = "f2a358c1"
+CheckSum1 = "ec90c8c8"
+CheckSum2 = "f33257dd"
+CheckSum3 = "2d2550ea"
+CheckSum4 = "79595395"
+CheckSum5 = "1dc1fbe0"
+CheckSum6 = "56301244"
+Version = "2300"
+AppName = "NAD module"
+
+[IT\NAD\4\default\application]
+FileName = "usf_ac75_rev02003n.usf"
+FileSize = "3634629"
+CheckSum = "f2a358c1"
+CheckSum1 = "ec90c8c8"
+CheckSum2 = "f33257dd"
+CheckSum3 = "2d2550ea"
+CheckSum4 = "79595395"
+CheckSum5 = "1dc1fbe0"
+CheckSum6 = "56301244"
+Version = "2300"
+AppName = "NAD module"
+
+#############################################################################
+#
+# MainUnit ImageLayout (9307)
+#
+#############################################################################
+
+[ImageLayout@MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit ImageLayout (9307)"
+
+
+# ATTENTION!
+#           Do not remove the metainformation for the layout!
+#           Else the image headers of not contained images will be killed!
+[MU9307\ImageLayout\ipl]
+ImageType = "Ipl"
+ImageStartAddress = "0x00000000"
+ImageSize = "63264"
+
+[MU9307\ImageLayout\fpga]
+ImageType = "Fpga"
+ImageStartAddress = "0x00040000"
+ImageSize = "746472"
+
+[MU9307\ImageLayout\fpga-emg]
+ImageType = "EmergencyFpga"
+ImageStartAddress = "0x00100000"
+ImageSize = "746472"
+
+[MU9307\ImageLayout\ifs-emg]
+ImageType = "EmergencyIfs"
+ImageStartAddress = "0x001C0000"
+ImageSize = "4666284"
+
+[MU9307\ImageLayout\ifs-root]
+ImageType = "IfsNeededForApplication"
+ImageStartAddress = "0x00780000"
+ImageSize = "36867476"
+
+[MU9307\ImageLayout\efs-extended]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x03800000"
+ImageSize = "23068672"
+
+[MU9307\ImageLayout\efs-system]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x04E00000"
+ImageSize = "20971520"
+
+[MU9307\ImageLayout\efs-persist]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x06200000"
+ImageSize = "30408704"
+
+
+
+#############################################################################
+#
+# MainUnit ImageLayout (9308)
+#
+#############################################################################
+
+[ImageLayout@MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit ImageLayout (9308)"
+
+
+# ATTENTION!
+#           Do not remove the metainformation for the layout!
+#           Else the image headers of not contained images will be killed!
+[MU9308\ImageLayout\ipl]
+ImageType = "Ipl"
+ImageStartAddress = "0x00000000"
+ImageSize = "63264"
+
+[MU9308\ImageLayout\fpga]
+ImageType = "Fpga"
+ImageStartAddress = "0x00040000"
+ImageSize = "746472"
+
+[MU9308\ImageLayout\fpga-emg]
+ImageType = "EmergencyFpga"
+ImageStartAddress = "0x00100000"
+ImageSize = "746472"
+
+[MU9308\ImageLayout\ifs-emg]
+ImageType = "EmergencyIfs"
+ImageStartAddress = "0x001C0000"
+ImageSize = "4666284"
+
+[MU9308\ImageLayout\ifs-root]
+ImageType = "IfsNeededForApplication"
+ImageStartAddress = "0x00780000"
+ImageSize = "36867476"
+
+[MU9308\ImageLayout\efs-extended]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x03800000"
+ImageSize = "23068672"
+
+[MU9308\ImageLayout\efs-system]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x04E00000"
+ImageSize = "20971520"
+
+[MU9308\ImageLayout\efs-persist]
+ImageType = "EfsNeededForApplication"
+ImageStartAddress = "0x06200000"
+ImageSize = "30408704"
+
+
+
+#############################################################################
+#
+# MainUnit (9307)
+#
+#############################################################################
+
+[MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9307)"
+scriptPre = "./MU9307/preUpdateScript"
+scriptPreName = "MU-PreScript"
+scriptPreCRC = "910d36"
+scriptPreMaxTime = "20"
+scriptPost = "./MU9307/postUpdateScript"
+scriptPostName = "MU-PostScript"
+scriptPostCRC = "bb86a52e"
+scriptPostMaxTime = "60"
+
+
+[MU9307\fpga-emg\41\default\Application]
+Link = "[MU9308\fpga-emg\41\default\Application]"
+
+[MU9307\ifs-emg\41\default\Application]
+Link = "[MU9308\ifs-emg\41\default\Application]"
+
+[MU9307\ifs-root\41\default\Application]
+Link = "[MU9308\ifs-root\41\default\Application]"
+
+[MU9307\efs-system\41\default\Application]
+Link = "[MU9308\efs-system\41\default\Application]"
+
+#############################################################################
+#
+# MainUnit (9308)
+#
+#############################################################################
+
+[MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9308)"
+scriptPre = "./MU9308/preUpdateScript"
+scriptPreName = "MU-PreScript"
+scriptPreCRC = "910d36"
+scriptPreMaxTime = "20"
+scriptPost = "./MU9308/postUpdateScript"
+scriptPostName = "MU-PostScript"
+scriptPostCRC = "bb86a52e"
+scriptPostMaxTime = "60"
+
+
+[MU9308\fpga-emg\41\default\Application]
+FileName = "SystemFPGA.hbbin"
+FileSize = "746472"
+CheckSum = "5d59f1f2"
+CheckSum1 = "8bec3ea8"
+Version = "1642"
+AppName = "fpga-emg image"
+FlashStartAddress = "0x00100000"
+
+[MU9308\ifs-emg\41\default\Application]
+FileName = "ifs-emg.ifs"
+FileSize = "4666284"
+CheckSum = "f0093043"
+CheckSum1 = "b9901116"
+CheckSum2 = "ad8498b5"
+CheckSum3 = "3c6ae736"
+CheckSum4 = "bbb6b1ac"
+CheckSum5 = "f85a6ced"
+CheckSum6 = "f7e81d36"
+CheckSum7 = "acbcc2db"
+CheckSum8 = "3302f2ec"
+Version = "30"
+AppName = "ifs-emg image"
+FlashStartAddress = "0x001C0000"
+
+[MU9308\ifs-root\41\default\Application]
+FileName = "ifs-root.ifs"
+FileSize = "36867476"
+CheckSum = "ff781876"
+CheckSum1 = "e4d821dd"
+CheckSum2 = "6ac94dea"
+CheckSum3 = "67ceb57a"
+CheckSum4 = "563ebdca"
+CheckSum5 = "c705133f"
+CheckSum6 = "1d1dabe3"
+CheckSum7 = "a50a450c"
+CheckSum8 = "89a133c5"
+CheckSum9 = "561000b5"
+CheckSum10 = "e5c0caf3"
+CheckSum11 = "6f219d60"
+CheckSum12 = "4f175f04"
+CheckSum13 = "2cebe54f"
+CheckSum14 = "52aa2d78"
+CheckSum15 = "56608977"
+CheckSum16 = "27a6ff9f"
+CheckSum17 = "d81bf3de"
+CheckSum18 = "6bcedf8d"
+CheckSum19 = "e433fa2d"
+CheckSum20 = "ba2216cb"
+CheckSum21 = "3785ea65"
+CheckSum22 = "579c9d9b"
+CheckSum23 = "455c9e0f"
+CheckSum24 = "490a82b1"
+CheckSum25 = "303c25e2"
+CheckSum26 = "6f3ba337"
+CheckSum27 = "1dc9dec9"
+CheckSum28 = "94de2f68"
+CheckSum29 = "fc9e0e89"
+CheckSum30 = "1954b14f"
+CheckSum31 = "779d9e93"
+CheckSum32 = "987f8f00"
+CheckSum33 = "6f7de5f6"
+CheckSum34 = "7dcfa16c"
+CheckSum35 = "808e6256"
+CheckSum36 = "65e24963"
+CheckSum37 = "ee7e620d"
+CheckSum38 = "10f3ca35"
+CheckSum39 = "4909d8fc"
+CheckSum40 = "aac5354"
+CheckSum41 = "c76ecb08"
+CheckSum42 = "2e58470d"
+CheckSum43 = "2de22621"
+CheckSum44 = "79a9694a"
+CheckSum45 = "2ec54ea3"
+CheckSum46 = "c33d639a"
+CheckSum47 = "9c1169d1"
+CheckSum48 = "4660d479"
+CheckSum49 = "f783fa01"
+CheckSum50 = "5a9c8ab8"
+CheckSum51 = "8b3b8080"
+CheckSum52 = "3fe8afe2"
+CheckSum53 = "7823296f"
+CheckSum54 = "f346dbf7"
+CheckSum55 = "738ce7e6"
+CheckSum56 = "9e81d8b2"
+CheckSum57 = "689c28b8"
+CheckSum58 = "b592564c"
+CheckSum59 = "15a71957"
+CheckSum60 = "60000440"
+CheckSum61 = "dee8df15"
+CheckSum62 = "3b15639b"
+CheckSum63 = "383ad1b8"
+CheckSum64 = "afddf36d"
+CheckSum65 = "dcf9518e"
+CheckSum66 = "f8f5d6c0"
+CheckSum67 = "aa4698d9"
+CheckSum68 = "15298927"
+CheckSum69 = "878cc5d0"
+CheckSum70 = "636ebe86"
+Version = "1076"
+InstalledComponent = "sds"
+InstalledVersion = "1.0.0"
+AppName = "ifs-root image"
+FlashStartAddress = "0x00780000"
+
+[MU9308\efs-system\41\default\Application]
+FileName = "efs-system.efs"
+FileSize = "20971520"
+CheckSum = "ebdfa59a"
+CheckSum1 = "cfa71780"
+CheckSum2 = "e6b5ec67"
+CheckSum3 = "2392ad25"
+CheckSum4 = "17ef475b"
+CheckSum5 = "48be1a1b"
+CheckSum6 = "36e7241"
+CheckSum7 = "ec5b9494"
+CheckSum8 = "25b27df1"
+CheckSum9 = "95fc1721"
+CheckSum10 = "d97346fb"
+CheckSum11 = "e5a20908"
+CheckSum12 = "f0c4d017"
+CheckSum13 = "8b53b299"
+CheckSum14 = "ef2cbcfe"
+CheckSum15 = "af033a8f"
+CheckSum16 = "eef9e57e"
+CheckSum17 = "584b29bb"
+CheckSum18 = "9a7e8fc9"
+CheckSum19 = "6d3a2e19"
+CheckSum20 = "6f01ce80"
+CheckSum21 = "5f73266a"
+CheckSum22 = "d3358232"
+CheckSum23 = "6ea39996"
+CheckSum24 = "a0b4c8a"
+CheckSum25 = "136cfcf0"
+CheckSum26 = "8697fada"
+CheckSum27 = "a2998ec3"
+CheckSum28 = "2a91f9ae"
+CheckSum29 = "28b0aaa9"
+CheckSum30 = "ba57d187"
+CheckSum31 = "345557a6"
+CheckSum32 = "8466a2b2"
+CheckSum33 = "abd498f5"
+CheckSum34 = "27f718d4"
+CheckSum35 = "980c2f6f"
+CheckSum36 = "e4ba0da"
+CheckSum37 = "8ccc4d7e"
+CheckSum38 = "64bbc240"
+CheckSum39 = "26ffda17"
+Version = "1076"
+AppName = "efs-system image"
+FlashStartAddress = "0x04E00000"
+
+#############################################################################
+#
+# MainUnit (9307)
+#
+#############################################################################
+
+[efs-persist@MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9307)"
+
+
+[MU9307\efs-persist\41\default\Application]
+Link = "[MU9308\efs-persist\41\default\Application]"
+
+#############################################################################
+#
+# MainUnit (9308)
+#
+#############################################################################
+
+[efs-persist@MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9308)"
+
+
+[MU9308\efs-persist\41\default\Application]
+FileName = "efs-persist.efs"
+FileSize = "30408704"
+CheckSum = "ada67c62"
+CheckSum1 = "0f0ebbae"
+CheckSum2 = "636919de"
+CheckSum3 = "b0fc00c4"
+CheckSum4 = "d8581415"
+CheckSum5 = "4c9a2fac"
+CheckSum6 = "3b1e1e43"
+CheckSum7 = "028880d3"
+CheckSum8 = "c581ea6e"
+CheckSum9 = "9a4d101f"
+CheckSum10 = "51a316c6"
+CheckSum11 = "d2eb6832"
+CheckSum12 = "7fd5e237"
+CheckSum13 = "b1932a52"
+CheckSum14 = "9c126c04"
+CheckSum15 = "00ae307c"
+CheckSum16 = "575d9d39"
+CheckSum17 = "57851cde"
+CheckSum18 = "6fe3ab79"
+CheckSum19 = "37cecd0c"
+CheckSum20 = "14a16fd4"
+CheckSum21 = "e2118d77"
+CheckSum22 = "02905a95"
+CheckSum23 = "6b27a8b1"
+CheckSum24 = "717b88a1"
+CheckSum25 = "ada75b17"
+CheckSum26 = "bb637c8f"
+CheckSum27 = "67a4b908"
+CheckSum28 = "61dff3b2"
+CheckSum29 = "be7b1b30"
+CheckSum30 = "1fc47d4e"
+CheckSum31 = "7dbeac6a"
+CheckSum32 = "8466a2b2"
+CheckSum33 = "abd498f5"
+CheckSum34 = "27f718d4"
+CheckSum35 = "980c2f6f"
+CheckSum36 = "0e4ba0da"
+CheckSum37 = "8ccc4d7e"
+CheckSum38 = "64bbc240"
+CheckSum39 = "ec8bf88d"
+CheckSum40 = "8d333ef1"
+CheckSum41 = "252af717"
+CheckSum42 = "c22b58ee"
+CheckSum43 = "4ff12d2a"
+CheckSum44 = "19010d0d"
+CheckSum45 = "651d9169"
+CheckSum46 = "39332cfd"
+CheckSum47 = "f97f2a60"
+CheckSum48 = "1a184ded"
+CheckSum49 = "601ce3d0"
+CheckSum50 = "4ad482b1"
+CheckSum51 = "70a28d2e"
+CheckSum52 = "f5540e4b"
+CheckSum53 = "21874124"
+CheckSum54 = "054f1823"
+CheckSum55 = "023cdb7e"
+CheckSum56 = "de5589da"
+CheckSum57 = "7f9d3a2b"
+Version = "325"
+AppName = "efs-persist image"
+FlashStartAddress = "0x06200000"
+
+#############################################################################
+#
+# MapStyles
+#
+#############################################################################
+
+[MapStyles]
+VendorInfo = "HarmanBecker"
+DeviceDescription = "MapStyles"
+
+
+[MapStyles\ECE02\0\default\File]
+CheckSum = "af907fe9"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles ECE v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/01/MMI3G_MapArchive_H_02_01.xar"
+filesize = "4351084"
+source = "MMI3G_MapArchive_H_02_01.xar"
+version = "67"
+
+[MapStyles\ME02\0\default\File]
+CheckSum = "1d3d5fcc"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles ME v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/04/MMI3G_MapArchive_H_02_04.xar"
+filesize = "4351196"
+source = "MMI3G_MapArchive_H_02_04.xar"
+version = "67"
+
+[MapStyles\AN02\0\default\File]
+CheckSum = "afc8e9d"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles AN v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/10/MMI3G_MapArchive_H_02_10.xar"
+filesize = "4351364"
+source = "MMI3G_MapArchive_H_02_10.xar"
+version = "67"
+
+[MapStyles\NAR04\0\default\File]
+CheckSum = "f241663a"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles NAR v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/02/MMI3G_MapArchive_H_04_02.xar"
+filesize = "4750024"
+source = "MMI3G_MapArchive_H_04_02.xar"
+version = "67"
+
+[MapStyles\LA02\0\default\File]
+CheckSum = "7cfa41ce"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles LA v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/03/MMI3G_MapArchive_H_02_03.xar"
+filesize = "4338972"
+source = "MMI3G_MapArchive_H_02_03.xar"
+version = "67"
+
+[MapStyles\AN04\0\default\File]
+CheckSum = "e73f7c9d"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles AN v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/10/MMI3G_MapArchive_H_04_10.xar"
+filesize = "4770696"
+source = "MMI3G_MapArchive_H_04_10.xar"
+version = "67"
+
+[MapStyles\IND04\0\default\File]
+CheckSum = "dd7b7a8e"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles IND v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/11/MMI3G_MapArchive_H_04_11.xar"
+filesize = "4769952"
+source = "MMI3G_MapArchive_H_04_11.xar"
+version = "67"
+
+[MapStyles\ASIA04\0\default\File]
+CheckSum = "c0535db2"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles ASIA v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/08/MMI3G_MapArchive_H_04_08.xar"
+filesize = "4770528"
+source = "MMI3G_MapArchive_H_04_08.xar"
+version = "67"
+
+[MapStyles\ME04\0\default\File]
+CheckSum = "fd744188"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles ME v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/04/MMI3G_MapArchive_H_04_04.xar"
+filesize = "4770528"
+source = "MMI3G_MapArchive_H_04_04.xar"
+version = "67"
+
+[MapStyles\SA04\0\default\File]
+CheckSum = "b6411310"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles SA v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/09/MMI3G_MapArchive_H_04_09.xar"
+filesize = "4770296"
+source = "MMI3G_MapArchive_H_04_09.xar"
+version = "67"
+
+[MapStyles\ECE04\0\default\File]
+CheckSum = "40591fcd"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles ECE v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/01/MMI3G_MapArchive_H_04_01.xar"
+filesize = "4805040"
+source = "MMI3G_MapArchive_H_04_01.xar"
+version = "67"
+
+[MapStyles\HM04\0\default\File]
+CheckSum = "c0535db2"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles HM v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/07/MMI3G_MapArchive_H_04_07.xar"
+filesize = "4770528"
+source = "MMI3G_MapArchive_H_04_07.xar"
+version = "67"
+
+[MapStyles\SA02\0\default\File]
+CheckSum = "5054ead9"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles SA v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/09/MMI3G_MapArchive_H_02_09.xar"
+filesize = "4351032"
+source = "MMI3G_MapArchive_H_02_09.xar"
+version = "67"
+
+[MapStyles\HM02\0\default\File]
+CheckSum = "4ef58305"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles HM v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/07/MMI3G_MapArchive_H_02_07.xar"
+filesize = "4351196"
+source = "MMI3G_MapArchive_H_02_07.xar"
+version = "67"
+
+[MapStyles\LA04\0\default\File]
+CheckSum = "154aa8ec"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles LA v04"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/03/MMI3G_MapArchive_H_04_03.xar"
+filesize = "4767552"
+source = "MMI3G_MapArchive_H_04_03.xar"
+version = "67"
+
+[MapStyles\ASIA02\0\default\File]
+CheckSum = "4ef58305"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles ASIA v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/08/MMI3G_MapArchive_H_02_08.xar"
+filesize = "4351196"
+source = "MMI3G_MapArchive_H_02_08.xar"
+version = "67"
+
+[MapStyles\NAR02\0\default\File]
+CheckSum = "320c79d3"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles NAR v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/02/MMI3G_MapArchive_H_02_02.xar"
+filesize = "4588792"
+source = "MMI3G_MapArchive_H_02_02.xar"
+version = "67"
+
+[MapStyles\IND02\0\default\File]
+CheckSum = "900de71e"
+CheckSumSize = "209715200"
+CheckType = "CRC32_CheckReadData"
+CompatibilityVersion = "1.0"
+DeleteDestinationDirBeforeCopy = "true"
+DisplayName = "MapStyles IND v02"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+UseForUnit = "MU only"
+destination = "/mnt/nav/map/styles/11/MMI3G_MapArchive_H_02_11.xar"
+filesize = "4341288"
+source = "MMI3G_MapArchive_H_02_11.xar"
+version = "67"
+
+#############################################################################   
+#  
+# GPS_Chip
+#  
+############################################################################# 
+
+[MuGPS]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="GPS_Chip"
+
+[MuGPS\Main\31\default\application]
+FileName = "U500.gpb"
+FileSize = "280064"
+CheckSum = "daa05ef2"
+Version = "500"
+AppName = "GPS_Firmware"
+
+[MuGPS\Main\41\default\application]
+Link = "[MuGPS\Main\31\default\application]"
+
+#############################################################################   
+#  
+# INIC MainUnit
+#  
+############################################################################# 
+
+[MuINIC]
+VendorInfo="Harman/Becker Automotive"
+DeviceDescription="INIC MainUnit"
+NeedMuIocBoloMode = "true"
+
+[MuINIC\Main\41\default\application]
+FileName = "D1_OS81050_FW_V01_10_07_CS_V02_01_11.ipf"
+FileSize = "122010"
+CheckSum = "cc0066b9"
+Version = "17827601"
+AppName = "INIC MainUnit"
+
+#############################################################################
+#
+# Main Unit IO controller
+#
+#############################################################################
+
+[MuIOC]
+VendorInfo="HarmanBecker"
+DeviceDescription="Main Unit IO controller"
+NeedMuIocBoloMode = "true"
+NoExclusiveBoloUpdate = "true"
+
+
+[MuIOC\Main\41\default\Application]
+FileName = "V850app.bin"
+FileSize = "589760"
+CheckSum = "a1400e8f"
+CheckSum1 = "b04be5b2"
+Version = "1590"
+AppName = "IO controller"
+
+
+[MuIOC\Main\41\default\Bootloader]
+FileName = "V850bolo.bin"
+FileSize = "65536"
+CheckSum = "ab697ba6"
+Version = "789"
+
+#############################################################################
+#
+# Spare Part Number List
+#
+#############################################################################
+
+[MuTnrRef]
+VendorInfo="Audi"
+DeviceDescription="Spare Part Number List"
+
+
+[MuTnrRef\data\0\default\File]
+Version = "840"
+Source = "tnrref.csv"
+FileSize = "1708"
+Destination= "/mnt/efs-extended/tnrref.csv"
+DisplayName= "SparePartNumberList"
+DeleteDestinationDirBeforeCopy = "false"
+IsDestinationInFFS = "true"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "CRC32_CheckWrittenData"
+CheckSumSize = "524288"
+CheckSum = "1376e2ba"
+
+#############################################################################
+#
+# HybridTV-DVB 0550
+#
+#############################################################################
+
+[TVHybrid]
+VendorInfo="Hirschmann"
+DeviceDescription="HybridTV-DVB"
+
+
+[TVHybrid\SDA6000\6\default\Application]
+FileName="sda6000.bin"
+FileSize="1135616"
+Version="93"
+Checksum="e132119b"
+Checksum1="8c5da883"
+Checksum2="bfd5000a"
+
+[TVHybrid\mpeg\6\default\Application]
+FileName="MPEG.bin"
+FileSize="772032"
+Version="170"
+Checksum="7147a931"
+Checksum1="c3979f61"
+
+[TVHybrid\SDA6000\7\default\Application]
+FileName="sda6000.bin"
+FileSize="1135616"
+Version="93"
+Checksum="e132119b"
+Checksum1="8c5da883"
+Checksum2="bfd5000a"
+
+[TVHybrid\mpeg\7\default\Application]
+FileName="MPEG.bin"
+FileSize="772032"
+Version="170"
+Checksum="7147a931"
+Checksum1="c3979f61"
+
+
+[TVHybrid\SDA6000\6\default\Bootloader]
+FileName="boot.bin"
+FileSize="115664"
+Version="60"
+Checksum="c04d2c88"
+
+
+[TVHybrid\SDA6000\7\default\Bootloader]
+FileName="boot.bin"
+FileSize="115664"
+Version="60"
+Checksum="c04d2c88"
+
+
+
+#############################################################################
+#
+# MainUnit (9307)
+#
+#############################################################################
+
+[fpga@MU9307]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9307)"
+
+
+[MU9307\fpga\41\default\Application]
+Link = "[MU9308\fpga\41\default\Application]"
+
+#############################################################################
+#
+# MainUnit (9308)
+#
+#############################################################################
+
+[fpga@MU9308]
+VendorInfo="HarmanBecker"
+DeviceDescription="MainUnit (9308)"
+
+
+[MU9308\fpga\41\default\Application]
+FileName = "SystemFPGA.hbbin"
+FileSize = "746472"
+CheckSum = "216aa13d"
+CheckSum1 = "9e38bf96"
+Version = "2020"
+AppName = "fpga image"
+FlashStartAddress = "0x00040000"
+
+#############################################################################
+#
+# Speech - Tts
+#
+#############################################################################
+
+[sss]
+VendorInfo="HarmanBecker"
+DeviceDescription="Speech - Tts"
+
+
+[sss\general\0\default\Dir]
+Version = "61"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "303931"
+Destination= "/HBpersistence/sss/general"
+DisplayName= "Speech - General"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "true"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "eb598d27"
+
+[sss\recog de_DE\0\default\Dir]
+Version = "48"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "13286269"
+Destination= "/mnt/sss/recog/de_DE"
+DisplayName= "Speech - recog de_DE"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "400072d0"
+CheckSum1 = "9f06b180"
+CheckSum2 = "f2ab58be"
+CheckSum3 = "83fb726b"
+CheckSum4 = "c441105"
+CheckSum5 = "280657a4"
+CheckSum6 = "6fa3ee64"
+CheckSum7 = "1df14c01"
+CheckSum8 = "c3f15f1d"
+CheckSum9 = "5ad8715d"
+CheckSum10 = "888c206e"
+CheckSum11 = "f0f006fa"
+CheckSum12 = "81e203da"
+CheckSum13 = "9d5411ab"
+CheckSum14 = "39b2fefd"
+CheckSum15 = "c3915084"
+CheckSum16 = "94294a00"
+CheckSum17 = "1ba2347f"
+CheckSum18 = "4447598c"
+CheckSum19 = "584f2189"
+CheckSum20 = "62e61601"
+CheckSum21 = "62329513"
+CheckSum22 = "99869b1c"
+CheckSum23 = "cf7f3975"
+CheckSum24 = "16c119bd"
+
+[sss\recog en_GB\0\default\Dir]
+Version = "47"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "12415779"
+Destination= "/mnt/sss/recog/en_GB"
+DisplayName= "Speech - recog en_GB"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "78d157ae"
+CheckSum1 = "34bfc10b"
+CheckSum2 = "73dab3db"
+CheckSum3 = "3eb139fe"
+CheckSum4 = "2b65dfb3"
+CheckSum5 = "dbfd43b"
+CheckSum6 = "53d08de7"
+CheckSum7 = "e10a7d4c"
+CheckSum8 = "ea646e2a"
+CheckSum9 = "651d6151"
+CheckSum10 = "42612d27"
+CheckSum11 = "b0c4adc8"
+CheckSum12 = "ae7d2956"
+CheckSum13 = "a24c6555"
+CheckSum14 = "4de9bd5e"
+CheckSum15 = "4450b3cc"
+CheckSum16 = "e49a42f9"
+CheckSum17 = "ab3c8046"
+CheckSum18 = "1d071329"
+CheckSum19 = "3cbc3245"
+CheckSum20 = "d706a308"
+CheckSum21 = "23695d27"
+CheckSum22 = "9756158"
+
+[sss\recog es_ES\0\default\Dir]
+Version = "47"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "10797097"
+Destination= "/mnt/sss/recog/es_ES"
+DisplayName= "Speech - recog es_ES"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "47658cb4"
+CheckSum1 = "9858087d"
+CheckSum2 = "10b9413"
+CheckSum3 = "a67483d3"
+CheckSum4 = "93326cc1"
+CheckSum5 = "4dab98e4"
+CheckSum6 = "48bad0f8"
+CheckSum7 = "a9a127d3"
+CheckSum8 = "8071710e"
+CheckSum9 = "6514f809"
+CheckSum10 = "342511d5"
+CheckSum11 = "5ed3b5a8"
+CheckSum12 = "5a29f6a5"
+CheckSum13 = "be6ac521"
+CheckSum14 = "c1b71f4c"
+CheckSum15 = "58a3d87e"
+CheckSum16 = "abbf804f"
+CheckSum17 = "1e09e734"
+CheckSum18 = "756fa324"
+CheckSum19 = "ab4c095b"
+
+[sss\recog fr_FR\0\default\Dir]
+Version = "47"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "13801732"
+Destination= "/mnt/sss/recog/fr_FR"
+DisplayName= "Speech - recog fr_FR"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "89cf75be"
+CheckSum1 = "e97fe2c0"
+CheckSum2 = "675d711d"
+CheckSum3 = "bec28021"
+CheckSum4 = "fa5d9c90"
+CheckSum5 = "c4c26c4b"
+CheckSum6 = "c6f2bb32"
+CheckSum7 = "f7441070"
+CheckSum8 = "37a17099"
+CheckSum9 = "cf092b1c"
+CheckSum10 = "93dddc0c"
+CheckSum11 = "8b10768d"
+CheckSum12 = "d18b3b96"
+CheckSum13 = "fca27bb9"
+CheckSum14 = "729d9af2"
+CheckSum15 = "ab7540e7"
+CheckSum16 = "9f1a2910"
+CheckSum17 = "b42b1d12"
+CheckSum18 = "3746f183"
+CheckSum19 = "5766190e"
+CheckSum20 = "4b7f718"
+CheckSum21 = "3f349513"
+CheckSum22 = "2278345f"
+CheckSum23 = "5811c7c"
+CheckSum24 = "6c7387d1"
+CheckSum25 = "46eb44f3"
+
+[sss\recog it_IT\0\default\Dir]
+Version = "48"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "13850890"
+Destination= "/mnt/sss/recog/it_IT"
+DisplayName= "Speech - recog it_IT"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "2693b532"
+CheckSum1 = "b600ff08"
+CheckSum2 = "d58a7704"
+CheckSum3 = "4d1dc1e4"
+CheckSum4 = "f54cc334"
+CheckSum5 = "bae8accc"
+CheckSum6 = "fa44f325"
+CheckSum7 = "fe7d5daa"
+CheckSum8 = "d9c65763"
+CheckSum9 = "ff102575"
+CheckSum10 = "4821a492"
+CheckSum11 = "ddbe97e9"
+CheckSum12 = "f66fc7b0"
+CheckSum13 = "88518542"
+CheckSum14 = "932a72fa"
+CheckSum15 = "31d60e1c"
+CheckSum16 = "d6a8c9af"
+CheckSum17 = "4bbbd5cb"
+CheckSum18 = "9f3c1ccd"
+CheckSum19 = "aa54f57b"
+CheckSum20 = "fd55e7bc"
+CheckSum21 = "c5dc5f0d"
+CheckSum22 = "ce6b4cf"
+CheckSum23 = "d5ec30d9"
+CheckSum24 = "65b89ae1"
+CheckSum25 = "7e2f5a02"
+
+[sss\recog nl_NL\0\default\Dir]
+Version = "47"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "13030763"
+Destination= "/mnt/sss/recog/nl_NL"
+DisplayName= "Speech - recog nl_NL"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "ff5ab320"
+CheckSum1 = "ee004c57"
+CheckSum2 = "c3a59c7a"
+CheckSum3 = "cda16224"
+CheckSum4 = "a1704124"
+CheckSum5 = "69111d90"
+CheckSum6 = "d1e64ba6"
+CheckSum7 = "2c2b8c16"
+CheckSum8 = "26bfc45d"
+CheckSum9 = "f8040500"
+CheckSum10 = "8f76a7d2"
+CheckSum11 = "847e6fe6"
+CheckSum12 = "c8791281"
+CheckSum13 = "1cc693fe"
+CheckSum14 = "64ca9742"
+CheckSum15 = "696ec192"
+CheckSum16 = "9886529a"
+CheckSum17 = "6fb2075f"
+CheckSum18 = "9ba35861"
+CheckSum19 = "969488b0"
+CheckSum20 = "76c1ea8d"
+CheckSum21 = "ad520cd9"
+CheckSum22 = "c2fef4b7"
+CheckSum23 = "c1c20169"
+
+[sss\recog pt_PT\0\default\Dir]
+Version = "47"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "15053333"
+Destination= "/mnt/sss/recog/pt_PT"
+DisplayName= "Speech - recog pt_PT"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "f77d0ba9"
+CheckSum1 = "a9c04234"
+CheckSum2 = "c7073fa8"
+CheckSum3 = "c64c1c99"
+CheckSum4 = "a2f0be9c"
+CheckSum5 = "ccdb67e5"
+CheckSum6 = "4eae1a46"
+CheckSum7 = "bac69cbf"
+CheckSum8 = "51d7236d"
+CheckSum9 = "9c505c6a"
+CheckSum10 = "8cdb8ed0"
+CheckSum11 = "8685df6e"
+CheckSum12 = "f31b9e6b"
+CheckSum13 = "c45af6d3"
+CheckSum14 = "c1991429"
+CheckSum15 = "75872589"
+CheckSum16 = "49ca327"
+CheckSum17 = "712f3fa0"
+CheckSum18 = "ccbe517a"
+CheckSum19 = "8f57343e"
+CheckSum20 = "28ecec41"
+CheckSum21 = "83c586be"
+CheckSum22 = "b05511ae"
+CheckSum23 = "8d18ad27"
+CheckSum24 = "ef97a5f0"
+CheckSum25 = "a6bd01c9"
+CheckSum26 = "bfdaa2b6"
+CheckSum27 = "79c2b100"
+
+[sss\recog en_SA\0\default\Dir]
+Version = "47"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "10718147"
+Destination= "/mnt/sss/recog/en_SA"
+DisplayName= "Speech - recog en_SA"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "e2cfe1b2"
+CheckSum1 = "34bfc10b"
+CheckSum2 = "b4b76048"
+CheckSum3 = "e32164bd"
+CheckSum4 = "308703b6"
+CheckSum5 = "88c310ad"
+CheckSum6 = "d23a3272"
+CheckSum7 = "eea480d8"
+CheckSum8 = "abaa90b9"
+CheckSum9 = "17b7e98e"
+CheckSum10 = "ad75938d"
+CheckSum11 = "e291bf70"
+CheckSum12 = "f5e0fdb9"
+CheckSum13 = "8753af0e"
+CheckSum14 = "4dc51478"
+CheckSum15 = "17168a39"
+CheckSum16 = "251d8836"
+CheckSum17 = "2e2156d4"
+CheckSum18 = "ae4d18b"
+CheckSum19 = "1289b925"
+
+[sss\tts de_DE\0\default\Dir]
+Version = "35"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "21622332"
+Destination= "/mnt/sss/tts/de_DE"
+DisplayName= "Speech - tts de_DE"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "f91933c9"
+CheckSum1 = "9a004999"
+CheckSum2 = "5c36def9"
+CheckSum3 = "57d66a45"
+CheckSum4 = "3e0650fe"
+CheckSum5 = "2b7120ef"
+CheckSum6 = "5c42dea4"
+CheckSum7 = "419d263e"
+CheckSum8 = "c6040cbf"
+CheckSum9 = "94db776"
+CheckSum10 = "e0031346"
+CheckSum11 = "24e68587"
+CheckSum12 = "5dc450f6"
+CheckSum13 = "548b943a"
+CheckSum14 = "930f693"
+CheckSum15 = "b498e8c3"
+CheckSum16 = "fdfa36e0"
+CheckSum17 = "175faa54"
+CheckSum18 = "8faf2248"
+CheckSum19 = "cfaa7fcd"
+CheckSum20 = "bde991e7"
+CheckSum21 = "e0749743"
+CheckSum22 = "b6191290"
+CheckSum23 = "41e2a7e8"
+CheckSum24 = "d595e22"
+CheckSum25 = "ffd6a7d4"
+CheckSum26 = "d917027e"
+CheckSum27 = "fe285839"
+CheckSum28 = "4780819"
+CheckSum29 = "192ff75a"
+CheckSum30 = "efc98a04"
+CheckSum31 = "bb824b79"
+CheckSum32 = "9f511488"
+CheckSum33 = "7414e0b4"
+CheckSum34 = "79bff432"
+CheckSum35 = "131e0280"
+CheckSum36 = "2650321e"
+CheckSum37 = "f35017a5"
+CheckSum38 = "722cb66e"
+CheckSum39 = "63926e88"
+CheckSum40 = "5a8b3ff6"
+CheckSum41 = "60647952"
+
+[sss\tts en_GB\0\default\Dir]
+Version = "32"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "22530446"
+Destination= "/mnt/sss/tts/en_GB"
+DisplayName= "Speech - tts en_GB"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "ca8551e1"
+CheckSum1 = "8f2a91a9"
+CheckSum2 = "a82d4540"
+CheckSum3 = "693ba7b8"
+CheckSum4 = "27071929"
+CheckSum5 = "ef5d0ecb"
+CheckSum6 = "a750fee9"
+CheckSum7 = "3c8668db"
+CheckSum8 = "64f801c9"
+CheckSum9 = "7cbe967b"
+CheckSum10 = "7ac5ce0e"
+CheckSum11 = "3582c31d"
+CheckSum12 = "30aa35dc"
+CheckSum13 = "b0f21f9a"
+CheckSum14 = "50900c61"
+CheckSum15 = "acef7b2d"
+CheckSum16 = "bc51838c"
+CheckSum17 = "a2586b8a"
+CheckSum18 = "e86091a9"
+CheckSum19 = "c6fa048a"
+CheckSum20 = "87e027e0"
+CheckSum21 = "7d1592e"
+CheckSum22 = "31389f0e"
+CheckSum23 = "a5861ef4"
+CheckSum24 = "5b58b594"
+CheckSum25 = "a9578e86"
+CheckSum26 = "9ffed461"
+CheckSum27 = "9eec7e59"
+CheckSum28 = "6a650026"
+CheckSum29 = "58d711ab"
+CheckSum30 = "635b8bf0"
+CheckSum31 = "7364fa6f"
+CheckSum32 = "fe4f7614"
+CheckSum33 = "4ace83c"
+CheckSum34 = "38650de"
+CheckSum35 = "379cb8fa"
+CheckSum36 = "3d1d0c3f"
+CheckSum37 = "a6a18c44"
+CheckSum38 = "c49b23a9"
+CheckSum39 = "ee9e01b3"
+CheckSum40 = "fef43f02"
+CheckSum41 = "354c69d9"
+CheckSum42 = "2ce75cf8"
+
+[sss\tts es_ES\0\default\Dir]
+Version = "32"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "22601169"
+Destination= "/mnt/sss/tts/es_ES"
+DisplayName= "Speech - tts es_ES"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "33a44161"
+CheckSum1 = "3f4895f5"
+CheckSum2 = "28e0fb7"
+CheckSum3 = "25841e86"
+CheckSum4 = "d1a3a902"
+CheckSum5 = "fcef548b"
+CheckSum6 = "2bb9f97b"
+CheckSum7 = "86a8eb7"
+CheckSum8 = "5d2d29b0"
+CheckSum9 = "c8d9e9df"
+CheckSum10 = "7725cd4c"
+CheckSum11 = "21210fe4"
+CheckSum12 = "bc07f65c"
+CheckSum13 = "a1ca36b5"
+CheckSum14 = "38efe14c"
+CheckSum15 = "90a37dfd"
+CheckSum16 = "e049df08"
+CheckSum17 = "61090ad5"
+CheckSum18 = "2abffc95"
+CheckSum19 = "4ec04a4f"
+CheckSum20 = "f41fa4e7"
+CheckSum21 = "65640445"
+CheckSum22 = "57a0ec1b"
+CheckSum23 = "63f4e51e"
+CheckSum24 = "30b494"
+CheckSum25 = "f1eded95"
+CheckSum26 = "8999e4d1"
+CheckSum27 = "85f5ed74"
+CheckSum28 = "9a4eb72f"
+CheckSum29 = "24dcf325"
+CheckSum30 = "1e1cac8"
+CheckSum31 = "f09ee6a7"
+CheckSum32 = "41a15306"
+CheckSum33 = "4380b15a"
+CheckSum34 = "58c8a76b"
+CheckSum35 = "13a585dc"
+CheckSum36 = "86358770"
+CheckSum37 = "21c73e13"
+CheckSum38 = "4e797262"
+CheckSum39 = "c957bd1d"
+CheckSum40 = "f88c30f7"
+CheckSum41 = "65c97e3e"
+CheckSum42 = "63a6d2a5"
+
+[sss\tts fr_FR\0\default\Dir]
+Version = "31"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "23625942"
+Destination= "/mnt/sss/tts/fr_FR"
+DisplayName= "Speech - tts fr_FR"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "18575551"
+CheckSum1 = "9568bf86"
+CheckSum2 = "a109c5c9"
+CheckSum3 = "cc46d9af"
+CheckSum4 = "3cdbdfe2"
+CheckSum5 = "996be8f5"
+CheckSum6 = "10ae3f26"
+CheckSum7 = "bb40d561"
+CheckSum8 = "2bc994fe"
+CheckSum9 = "416ec423"
+CheckSum10 = "793a39de"
+CheckSum11 = "fee02c36"
+CheckSum12 = "1f827508"
+CheckSum13 = "fc40837b"
+CheckSum14 = "11e8a973"
+CheckSum15 = "145219d2"
+CheckSum16 = "1f16bf25"
+CheckSum17 = "da986c7e"
+CheckSum18 = "ce11abdb"
+CheckSum19 = "c815085e"
+CheckSum20 = "56a639d8"
+CheckSum21 = "b79e4742"
+CheckSum22 = "cdac470"
+CheckSum23 = "6836a580"
+CheckSum24 = "3b1d51a4"
+CheckSum25 = "df4e848"
+CheckSum26 = "cf53b884"
+CheckSum27 = "6fac6781"
+CheckSum28 = "8b25ecf5"
+CheckSum29 = "ce4d1c49"
+CheckSum30 = "fea9ecc9"
+CheckSum31 = "52f5ced1"
+CheckSum32 = "206eff6c"
+CheckSum33 = "43e06229"
+CheckSum34 = "a2d19469"
+CheckSum35 = "9c0285e1"
+CheckSum36 = "a720549f"
+CheckSum37 = "1b0df68c"
+CheckSum38 = "76e45b01"
+CheckSum39 = "5688da90"
+CheckSum40 = "8ac7340b"
+CheckSum41 = "12366e6e"
+CheckSum42 = "4b0ed7c3"
+CheckSum43 = "20a9a6e4"
+CheckSum44 = "d014d780"
+
+[sss\tts it_IT\0\default\Dir]
+Version = "33"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "24580714"
+Destination= "/mnt/sss/tts/it_IT"
+DisplayName= "Speech - tts it_IT"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "3c170aa0"
+CheckSum1 = "db320468"
+CheckSum2 = "a2ae6922"
+CheckSum3 = "8465f145"
+CheckSum4 = "795c1235"
+CheckSum5 = "e0a69613"
+CheckSum6 = "28ae3b08"
+CheckSum7 = "7173021f"
+CheckSum8 = "52433fad"
+CheckSum9 = "e74cca4"
+CheckSum10 = "290dd2f4"
+CheckSum11 = "21ca48c1"
+CheckSum12 = "b5317d79"
+CheckSum13 = "c036cc7d"
+CheckSum14 = "64d6f2fb"
+CheckSum15 = "cd3c11ec"
+CheckSum16 = "55957999"
+CheckSum17 = "7a53d305"
+CheckSum18 = "61e30a04"
+CheckSum19 = "88d3eb22"
+CheckSum20 = "5235c626"
+CheckSum21 = "9e55489"
+CheckSum22 = "6fafc7c8"
+CheckSum23 = "2369f40d"
+CheckSum24 = "dfd6987b"
+CheckSum25 = "78117f00"
+CheckSum26 = "a4fd1eda"
+CheckSum27 = "1f408ba9"
+CheckSum28 = "f3a0cb82"
+CheckSum29 = "5c453159"
+CheckSum30 = "62de910a"
+CheckSum31 = "e98930ae"
+CheckSum32 = "941f9174"
+CheckSum33 = "800766"
+CheckSum34 = "11b91578"
+CheckSum35 = "cb03b64a"
+CheckSum36 = "fb1611bf"
+CheckSum37 = "be5bd8f2"
+CheckSum38 = "91730d85"
+CheckSum39 = "cb3bd738"
+CheckSum40 = "557e9c27"
+CheckSum41 = "eaa2c243"
+CheckSum42 = "ece7b2c3"
+CheckSum43 = "5c5eb418"
+CheckSum44 = "61126459"
+CheckSum45 = "4d352df9"
+CheckSum46 = "9ad8c381"
+
+[sss\tts nl_NL\0\default\Dir]
+Version = "32"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "20435457"
+Destination= "/mnt/sss/tts/nl_NL"
+DisplayName= "Speech - tts nl_NL"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "466d8c77"
+CheckSum1 = "f812184a"
+CheckSum2 = "2f62a382"
+CheckSum3 = "2c89892"
+CheckSum4 = "cef00200"
+CheckSum5 = "db605343"
+CheckSum6 = "64584289"
+CheckSum7 = "a99b0b42"
+CheckSum8 = "5c6dcf5c"
+CheckSum9 = "7e3b8502"
+CheckSum10 = "af90e194"
+CheckSum11 = "c8628aa0"
+CheckSum12 = "c7c9be8d"
+CheckSum13 = "e165c383"
+CheckSum14 = "73cb9f8f"
+CheckSum15 = "87e5e3e8"
+CheckSum16 = "4d00fb64"
+CheckSum17 = "843f55e7"
+CheckSum18 = "805f489f"
+CheckSum19 = "ed47c6c2"
+CheckSum20 = "b4c574f1"
+CheckSum21 = "5c52bfe1"
+CheckSum22 = "b651f56"
+CheckSum23 = "c733513d"
+CheckSum24 = "d5d25096"
+CheckSum25 = "bef95b7a"
+CheckSum26 = "87465a6d"
+CheckSum27 = "76539a71"
+CheckSum28 = "453897f1"
+CheckSum29 = "c0c15f47"
+CheckSum30 = "1c07422b"
+CheckSum31 = "5b5a0ae4"
+CheckSum32 = "57549026"
+CheckSum33 = "3d002585"
+CheckSum34 = "e6dd9ece"
+CheckSum35 = "5b9f3026"
+CheckSum36 = "c6b5fd05"
+CheckSum37 = "aa7fcd15"
+CheckSum38 = "5ea584ef"
+
+[sss\tts pt_PT\0\default\Dir]
+Version = "31"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "24443158"
+Destination= "/mnt/sss/tts/pt_PT"
+DisplayName= "Speech - tts pt_PT"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "e1bf2bde"
+CheckSum1 = "43728004"
+CheckSum2 = "8c35c433"
+CheckSum3 = "ecd79094"
+CheckSum4 = "265ed6"
+CheckSum5 = "83a90ded"
+CheckSum6 = "92698b4f"
+CheckSum7 = "2ff48131"
+CheckSum8 = "f2e756be"
+CheckSum9 = "15a946f1"
+CheckSum10 = "38c6ab4d"
+CheckSum11 = "a4f71d84"
+CheckSum12 = "96ac27f0"
+CheckSum13 = "ce7bbd43"
+CheckSum14 = "cf318e52"
+CheckSum15 = "71ecc2f3"
+CheckSum16 = "a2ce58c"
+CheckSum17 = "bebb5a00"
+CheckSum18 = "614fef5"
+CheckSum19 = "c7285bc4"
+CheckSum20 = "d5a419b7"
+CheckSum21 = "95df5615"
+CheckSum22 = "26a7dc70"
+CheckSum23 = "9c21d4e3"
+CheckSum24 = "c40d5c7a"
+CheckSum25 = "200de97b"
+CheckSum26 = "6a8f869"
+CheckSum27 = "eed3d6b2"
+CheckSum28 = "bd7a386e"
+CheckSum29 = "5c79bbff"
+CheckSum30 = "95abf01f"
+CheckSum31 = "2de3090b"
+CheckSum32 = "39589205"
+CheckSum33 = "7f7d1f4e"
+CheckSum34 = "837912fc"
+CheckSum35 = "6bf5cd13"
+CheckSum36 = "3a6953e9"
+CheckSum37 = "c6a55d8f"
+CheckSum38 = "594d3292"
+CheckSum39 = "58dca40"
+CheckSum40 = "4f1a46b6"
+CheckSum41 = "6df98d9e"
+CheckSum42 = "f38df9a1"
+CheckSum43 = "1048dd79"
+CheckSum44 = "efe4da4e"
+CheckSum45 = "67721e75"
+CheckSum46 = "8dc6d641"
+
+[sss\tts en_SA\0\default\Dir]
+Version = "33"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "19982991"
+Destination= "/mnt/sss/tts/en_SA"
+DisplayName= "Speech - tts en_SA"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "6a1c725b"
+CheckSum1 = "1f26aa79"
+CheckSum2 = "365888e2"
+CheckSum3 = "773ae844"
+CheckSum4 = "f7d796a3"
+CheckSum5 = "a010b5fd"
+CheckSum6 = "9d665308"
+CheckSum7 = "96496380"
+CheckSum8 = "599e1c7f"
+CheckSum9 = "cf3b5526"
+CheckSum10 = "d5890a9d"
+CheckSum11 = "6c34888e"
+CheckSum12 = "e0fbd363"
+CheckSum13 = "a374f287"
+CheckSum14 = "c76747a"
+CheckSum15 = "156df2b4"
+CheckSum16 = "9975d1f6"
+CheckSum17 = "e2cd5c7a"
+CheckSum18 = "6fa8f37a"
+CheckSum19 = "77d0ebf5"
+CheckSum20 = "db9ed11d"
+CheckSum21 = "28e7c4f7"
+CheckSum22 = "b709062c"
+CheckSum23 = "912f3927"
+CheckSum24 = "b90b2b41"
+CheckSum25 = "a458af1"
+CheckSum26 = "2aa2a5da"
+CheckSum27 = "2ec63755"
+CheckSum28 = "940f12b6"
+CheckSum29 = "e41d251a"
+CheckSum30 = "9d060e62"
+CheckSum31 = "96b6e421"
+CheckSum32 = "784d26d7"
+CheckSum33 = "65ce8ddb"
+CheckSum34 = "e0637ef3"
+CheckSum35 = "aee45ff6"
+CheckSum36 = "ef0990d"
+CheckSum37 = "7be65c95"
+
+[sss\tts ru_RU\0\default\Dir]
+Version = "34"
+RequiredComponent = "sds"
+RequiredVersion = "1.0.0"
+Source = ""
+FileSize = "24752927"
+Destination= "/mnt/sss/tts/ru_RU"
+DisplayName= "Speech - tts ru_RU"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "false"
+UpdateOnlyExisting = "false"
+CheckPoint = "2097152"
+CheckType = "skip"
+CheckSumSize = "524288"
+CheckSum = "a6a5c0e8"
+CheckSum1 = "e29fe157"
+CheckSum2 = "fff13ab8"
+CheckSum3 = "347c5b67"
+CheckSum4 = "33aeb75c"
+CheckSum5 = "f3a05a72"
+CheckSum6 = "8358f245"
+CheckSum7 = "d85b8a30"
+CheckSum8 = "53370b17"
+CheckSum9 = "713e8dfc"
+CheckSum10 = "c1f4718"
+CheckSum11 = "26ac2a63"
+CheckSum12 = "f6e049b6"
+CheckSum13 = "cc0208d5"
+CheckSum14 = "7748f083"
+CheckSum15 = "ac7b3c93"
+CheckSum16 = "5384b90a"
+CheckSum17 = "2b1369da"
+CheckSum18 = "863998b1"
+CheckSum19 = "b61d5c9f"
+CheckSum20 = "5afecacd"
+CheckSum21 = "cd2315"
+CheckSum22 = "8478164b"
+CheckSum23 = "6ede724d"
+CheckSum24 = "f192083"
+CheckSum25 = "e88b03fb"
+CheckSum26 = "1603aa55"
+CheckSum27 = "d7916d8a"
+CheckSum28 = "21432406"
+CheckSum29 = "e76ea12e"
+CheckSum30 = "6e2744b0"
+CheckSum31 = "7ac7691b"
+CheckSum32 = "6892717"
+CheckSum33 = "ce6ff18b"
+CheckSum34 = "fed5e49e"
+CheckSum35 = "64df1c8b"
+CheckSum36 = "79642537"
+CheckSum37 = "37ade86d"
+CheckSum38 = "1f81f84c"
+CheckSum39 = "2e2e6cb3"
+CheckSum40 = "61c3e87d"
+CheckSum41 = "259618e2"
+CheckSum42 = "b2a335a6"
+CheckSum43 = "92ae5043"
+CheckSum44 = "682434d3"
+CheckSum45 = "15151b21"
+CheckSum46 = "bde5f93e"
+
+#############################################################################
+#
+# MU Consistency
+#
+#############################################################################
+
+[MUConsistency]
+VendorInfo = "HarmanBecker"
+DeviceDescription = "MU Consistency"
+
+[MUConsistency\Data\0\default\File]
+Version = "187"
+Source = "MainUnit-version2.txt"
+FileSize = "1316"
+Destination = "/HBpersistence/SWDL/MainUnit-version2.txt"
+DisplayName = "MU Consistency"
+DeleteDestinationDirBeforeCopy = "true"
+IsDestinationInFFS = "true"
+UpdateOnlyExisting = "false"
+CheckType = "CRC32_CheckWrittenData"
+CheckSum = "1974809643"

@@ -1,0 +1,68 @@
+# SVOX preproc system-configuration file
+#
+# Project(s): - AUDI
+# Version:1.0
+# Date: Nov. 07, 2006
+#
+# History:
+#
+# v1,     2006-11-07  Initial release
+# v1.1    2007-10-25  updated by YB(HB)
+#
+NETWORK CONTEXTEXTENSIONS
+
+
+PRODUCTIONS
+
+EEN_RULES_PLUS =
+
+   'één.'			Out<play<'waves/nl_NL_een__p.ans'>,play<end>>
+ | 'één'			Out<play<'waves/nl_NL_een2.ans'>,play<end>>
+
+ | 'éénentwintig.'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_twintig__p.ans'>,play<end>>
+ | 'éénendertig.'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_dertig__p.ans'>,play<end>>
+ | 'éénenveertig.'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_veertig__p.ans'>,play<end>>
+ | 'éénenvijftig.'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_vijftig__p.ans'>,play<end>>
+ | 'éénenzestig.'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_zestig__p.ans'>,play<end>>
+ | 'éénenzeventig.'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_zeventig__p.ans'>,play<end>>
+ | 'éénentachtig.'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_tachtig__p.ans'>,play<end>>
+ | 'éénennegentig.'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_negentig__p.ans'>,play<end>>
+
+ | 'éénentwintig'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_twintig.ans'>,play<end>>
+ | 'éénendertig'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_dertig.ans'>,play<end>>
+ | 'éénenveertig'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_veertig.ans'>,play<end>>
+ | 'éénenvijftig'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_vijftig.ans'>,play<end>>
+ | 'éénenzestig'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_zestig.ans'>,play<end>>
+ | 'éénenzeventig'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_zeventig.ans'>,play<end>>
+ | 'éénentachtig'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_tachtig.ans'>,play<end>>
+ | 'éénennegentig'	Out<play<'waves/nl_NL_eenen.ans'>,play<end>, play<'waves/nl_NL_negentig.ans'>,play<end>>
+.
+
+
+CONTEXTS
+
+CONTEXT DEFAULT =
+  ENABLE SYSTEM DEFAULT
+.
+
+CONTEXT TMC =                                       # Target context. To be activated at customer side.
+  ENABLE SYSTEM DEFAULT
+  ENABLE SYSTEM ACRONYMCAPS
+  ENABLE SYSTEM NAVI_RULES_PAUSE
+  ENABLE SYSTEM NAVI_ALL_RULES
+  ENABLE CONTEXTEXTENSIONS EEN_RULES_PLUS
+.
+
+
+CONTEXT NAVI =                                       # Target context. To be activated at customer side.
+  ENABLE SYSTEM DEFAULT
+  ENABLE SYSTEM ACRONYMCAPS
+  ENABLE SYSTEM NAVI_RULES_PAUSE
+  ENABLE SYSTEM NAVI_ALL_RULES
+  ENABLE CONTEXTEXTENSIONS EEN_RULES_PLUS
+.
+
+
+
+
+

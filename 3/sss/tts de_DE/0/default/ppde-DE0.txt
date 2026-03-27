@@ -1,0 +1,41 @@
+﻿# SVOX preproc system-configuration file
+# for SVOX-internal use only
+#
+# Project(s): - AUDI
+#
+# History:
+# 2007.03.20 - Update to include splices for TMC.
+# 2007.05.10 /HL - Digit numbers are covered in the file ppde-DE0.txt, changed name of this file to ppde-DE1.txt
+# 2007.05.21 /HL - Updates for TMC distances
+# 2007.05.25 /HL - Remerge of both TPP files (cf note above), updates for "in XY km"
+
+
+NETWORK CONTEXTEXTENSIONS
+
+
+
+PRODUCTIONS
+
+
+CONTEXTS
+
+CONTEXT DEFAULT =
+.
+
+CONTEXT NAVI =                                       # Target context. To be activated at customer side.
+  ENABLE SYSTEM DEFAULT
+  ENABLE SYSTEM ACRONYMCAPS
+  ENABLE SYSTEM NAVI_RULES_PAUSE
+  ENABLE SYSTEM NAVI_ALL_RULES
+  ENABLE SYSTEM NAVI_RULES_OTHER_PLUS
+  ENABLE SYSTEM TMC_RULES_OTHER_PLUS
+.
+
+CONTEXT TMC =                                       # Target context. To be activated at customer side.
+  ENABLE SYSTEM DEFAULT
+  ENABLE SYSTEM ACRONYMCAPS
+  ENABLE SYSTEM NAVI_RULES_PAUSE
+  ENABLE SYSTEM NAVI_ALL_RULES
+  ENABLE SYSTEM NAVI_RULES_OTHER_PLUS
+  ENABLE SYSTEM TMC_RULES_OTHER_PLUS
+.
